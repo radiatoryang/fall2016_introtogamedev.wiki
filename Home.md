@@ -1,6 +1,6 @@
 # WEEK 1
 
-### design: a personal Turtle Wushu variant... write out the COMPLETE rules on paper (!) so we can playtest them next week
+### design: a personal Turtle Wushu variant for ~7-8 players... write out the COMPLETE rules on paper (!) so we can playtest them next week
 
 ### read: chapter 1 of Game Design Workshop by Tracy Fullerton (2nd edition... but 3rd edition is probably similar?)
 
