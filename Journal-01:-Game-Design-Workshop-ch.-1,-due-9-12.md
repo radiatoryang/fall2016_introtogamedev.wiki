@@ -8,4 +8,4 @@
 ADD YOUR RESPONSES BELOW; SIGN YOUR RESPONSE WITH THE NAME YOU USE IN CLASS; DO NOT DELETE YOUR CLASSMATES' JOURNALS OR ELSE I WILL FIND YOU AND
 ***
 
-* (example) Robert: according to the reading, a good game designer listens to their teacher and is completely obedient
+* (example) Robert: according to the reading, a good game designer listens to their teacher and is completely obedient and reads instructions and...
