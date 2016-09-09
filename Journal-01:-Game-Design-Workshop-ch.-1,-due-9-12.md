@@ -9,3 +9,9 @@ ADD YOUR RESPONSES BELOW; SIGN YOUR RESPONSE WITH THE NAME YOU USE IN CLASS; DO 
 ***
 
 * (example) Robert: according to the reading, a good game designer listens to their teacher and is completely obedient and reads instructions and...
+
+Quan: 
+
+A good game designer needs to have patience. Sometimes the generated idea will fail to meet the expectations of the player. Rather than refusing to believe the outcome, the game designer has to improve the idea so that the game is enjoyable through the lens of the player. This process, also known as iterative process, can take longer than estimated and therefore patience is needed. Iteration is the repetitive process of brainstorming and testing. Because not all ideas are created ready for playing, constant testing and refinement is necessary for these ideas to reach their max potential. 
+
+Jenga is a game where you remove pieces from a block tower without causing the tower to fall. The designers of this game probably needed strong communication skills. Since the game is very simple in design, there was probably quite some debate over the rectangular shape and tower composition of the game.
