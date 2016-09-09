@@ -15,3 +15,11 @@ Quan:
 A good game designer needs to have patience. Sometimes the generated idea will fail to meet the expectations of the player. Rather than refusing to believe the outcome, the game designer has to improve the idea so that the game is enjoyable through the lens of the player. This process, also known as iterative process, can take longer than estimated and therefore patience is needed. Iteration is the repetitive process of brainstorming and testing. Because not all ideas are created ready for playing, constant testing and refinement is necessary for these ideas to reach their max potential. 
 
 Jenga is a game where you remove pieces from a block tower without causing the tower to fall. The designers of this game probably needed strong communication skills. Since the game is very simple in design, there was probably quite some debate over the rectangular shape and tower composition of the game.
+
+Fannie: 
+
+A good designer, according to Tracy Fullerton, has to have the passion to produce an amazing game that people will play. If the designer is not passionate about the games they plays, then they won't understand the users that they are designing for. By setting themselves in the mindset of the players, they are able to design for them. Fullerton states that " A passion for games and play is the one thread all great designers have in common."
+Iteration is the process of designing, testing, and evaluating the results over and over again until it's perfect (or somewhat perfect because you can always make updates). However, if you break down the iteration process, there are different components to it such as brainstorming goals and concepts, creating a physical prototype, presenting the prototype to secure funding and feedback, creating software prototypes, write up design documentations, produce the actual product with a team, and lastly quality assurance. 
+
+Go Fish is card game with around 3 to 6 players where each player takes a turn to ask for a card from another player to gain two of a kinds to discard from their own card deck. Something that is important in the game is the honor code because it is easy to lie to another player about what cards you have. In the case of designing the game, the designer would need to understand how the players would play. Which is why I believe, you can only get rid of cards at a rate of 2. 
+
