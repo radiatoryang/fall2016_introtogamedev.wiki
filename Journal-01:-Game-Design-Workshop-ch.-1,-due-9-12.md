@@ -24,6 +24,7 @@ Iteration is the process of designing, testing, and evaluating the results over 
 Go Fish is card game with around 3 to 6 players where each player takes a turn to ask for a card from another player to gain two of a kinds to discard from their own card deck. Something that is important in the game is the honor code because it is easy to lie to another player about what cards you have. In the case of designing the game, the designer would need to understand how the players would play. Which is why I believe, you can only get rid of cards at a rate of 2. 
 
 Laila:
+
 Good game designers need to have good communication skills. Most of the time, they will be working in a team where they will need to communicate with people of different backgrounds. A game designer also needs to be willing to listen and accept criticism in order to release a game that is a success. According to Tracy Fullerton, “games are not a form of one-way communication.” They need to have the ability to listen to feedback and make compromises.  Iteration is a process in which the designers will brainstorm ideas, test them, and then evaluate them. This process will continue until the evaluation is positive. 
 
 Sorry is a board game where you need to try to get all four of your pawns safely around the board before the other players. The designers of this game probably needed to take into account what type of experience the players would want and then design the cards accordingly.
