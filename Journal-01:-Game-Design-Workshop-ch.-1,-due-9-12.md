@@ -28,3 +28,9 @@ Laila:
 Good game designers need to have good communication skills. Most of the time, they will be working in a team where they will need to communicate with people of different backgrounds. A game designer also needs to be willing to listen and accept criticism in order to release a game that is a success. According to Tracy Fullerton, “games are not a form of one-way communication.” They need to have the ability to listen to feedback and make compromises.  Iteration is a process in which the designers will brainstorm ideas, test them, and then evaluate them. This process will continue until the evaluation is positive. 
 
 Sorry is a board game where you need to try to get all four of your pawns safely around the board before the other players. The designers of this game probably needed to take into account what type of experience the players would want and then design the cards accordingly.
+
+Hyun Tae Choi:
+
+A good game designer needs to have a lot of patience, and knowing that failure is another beginning. Failure is another beginning meaning that new ideas will come to mind and rules will be added and some will be deleted to ensure that the game will be fun. Iteration is testing, failing, editing, and repeating the process to perfect the game. Also, a good game designer needs to look at all the angles and not create the game where a skillful player will win the game every time.
+
+I played volleyball, where teammates are necessary, and if the ball touches the ground on your side of the net, you lose the point. This game design has a lot of testing and failing. This game needed to be tested by many players to ensure that the players would have fun and give feedback so that this sport can be perfected.
