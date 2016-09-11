@@ -48,3 +48,9 @@ A good game designer must not create his/her art, but the art of the audience.  
 Iteration is a process where you ideate, prototype, and evaluate the product over and over again by achieving small goals step at a time, until the product is ready to be produced.
 
 Monopoly is a game where you try to take over the all the lands and buildings by reaching them and using money.  The game exploits the very human nature: Greed, by giving the players the sense of satisfaction, accomplishment, and power when gaining more wealth and ruining your friends' lives.
+
+Adrienne:
+
+Good game designers need to be open minded. Their game won't be as successful if they don't listen to their team's and their playtesters concerns and suggestions because "games are not a form of one-way communication", as stated by Tracy Fullteron. When designing a game, iteration is necessary since "no one, no matter how smart they are, can conceive and produce a sophisticated game from a blank sheet of paper and perfect it without going through this process" according to Fullerton. Iteration is when a process gets repeated over and over a game. Games need to be playtested over and over again in order to make beneficial changes to the game for a more enjoyable player experience.
+
+Mancala is a game where you try to get the most stones in your depository while avoiding having stones stolen from you. Since the game is very simple, the game needed a sense of challenge or competition to keep the game enjoyable for players and allow the players to form strategies.
