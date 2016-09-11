@@ -41,3 +41,10 @@ A good game designer needs to be able to cooperate with the rest of the people i
 
 Chinese poker is a card game where up to 4 players try to get rid of all the cards in their hand by placing higher card combinations than the current one. The designers most likely assumed that the players knew ahead of time what the possible card combinations were since it’s similar to Poker.  
 
+David:
+
+A good game designer must not create his/her art, but the art of the audience.  When we look at an art piece hung up on the wall of MoMA, we try to look at the piece through the eyes of the artist and then try to understand it.  But with games, the designers must look through the eyes of the audience so they could skip the "looking through the eyes of an artist" process and look at it the way they see it and play it the way it was meant to be played.  The final goal of developing games is to allow the audience to engage with the designers' products fully and smoothly, and that should be the main focus. 
+
+Iteration is a process where you ideate, prototype, and evaluate the product over and over again by achieving small goals step at a time, until the product is ready to be produced.
+
+Monopoly is a game where you try to take over the all the lands and buildings by reaching them and using money.  The game exploits the very human nature: Greed, by giving the players the sense of satisfaction, accomplishment, and power when gaining more wealth and ruining your friends' lives.
