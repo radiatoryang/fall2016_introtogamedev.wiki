@@ -34,3 +34,10 @@ Hyun Tae Choi:
 A good game designer needs to have a lot of patience, and knowing that failure is another beginning. Failure is another beginning meaning that new ideas will come to mind and rules will be added and some will be deleted to ensure that the game will be fun. Iteration is testing, failing, editing, and repeating the process to perfect the game. Also, a good game designer needs to look at all the angles and not create the game where a skillful player will win the game every time.
 
 I played volleyball, where teammates are necessary, and if the ball touches the ground on your side of the net, you lose the point. This game design has a lot of testing and failing. This game needed to be tested by many players to ensure that the players would have fun and give feedback so that this sport can be perfected.
+
+Calvin:
+
+A good game designer needs to be able to cooperate with the rest of the people in order to perfect a game. They need to make compromises and consider feedback from play testers. This is because game designers that don’t listen to other people’s feedback might not notice the flaws in their designs. Tracy Fullerton states “…many game designers think that compromise is a bad word. But compromise is sometimes necessary, and if done well, it can be an important source of creative collaboration.” The concept of iteration is a cycle of steps that the game design process follows to create a successful game. If all the criteria are met, then the game gets taken out of the iteration cycle and it moves onto production. Fullerton explains that it “is the best mechanism by which you can elicit feedback and gain insight into your game.”
+
+Chinese poker is a card game where up to 4 players try to get rid of all the cards in their hand by placing higher card combinations than the current one. The designers most likely assumed that the players knew ahead of time what the possible card combinations were since it’s similar to Poker.  
+
