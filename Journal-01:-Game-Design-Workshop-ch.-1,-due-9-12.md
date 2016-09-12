@@ -64,6 +64,7 @@ The iterative process is a process in which designers must center their design t
 BlackJack is a card game, where multiple players each receive two cards, one facing towards the table and other facing up. Each player now tries to reach the highest possible score that's less or equal to 21, each player may also request extra card(s) but at their own demise. BlackJack probably has many iterations in order to perfect the game, from deciding whether 21 was the goal or not, to how many cards a player starts out with. This probably had a designer with a lot of patience, because dealing with numbers suck.
 
 Saif:
+
 A good game designer needs the ability to communicate clearly with others, the ability to work under pressure, and a passion for games. Game design is a very exhaustive collaborative effort that often requires long periods of dedication. Not only will one need the passion to last them through these dull periods, but they also need to work effectively to meet the deadline for a game. This is done through good communication and the ability to settle disputes between team members and play testers.
 
 Iteration is the process of repeating a design, test, and evaluation over and over again, improving upon different aspects until your game meets a given criteria. When a game undergoes the iterative process, it strives to achieve perfection.
