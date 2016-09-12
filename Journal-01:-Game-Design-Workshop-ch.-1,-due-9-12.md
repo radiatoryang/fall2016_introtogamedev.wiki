@@ -84,3 +84,11 @@ According to Fullerton, game designers should be “an advocate for the player,�
 Iteration is the process in which you “design, test, and evaluate the results over and over again,” “each time improving upon the gameplay” until your game is at its best. There are 6 main steps in the iteration process: brainstorming, physical prototyping, presentation, software prototyping, design documentation, and production. 
 
 Basketball is a sport that tests your skill and lets you play in many ways. I’m sure a lot of iteration was done in the design of the sport; there are still rules being added, taken away, and changed to this day (like the 3-second rule, the addition of the 3-point line, etc).
+
+Tiffany:
+
+According to Fullerton, a game designer should be a good listener, a cooperate team player, and a passionate gamer. A good game designer should be able to take in advice from the test players and other audiences. Being objective is very crucial during the game designing process so the designer will not " get too close to your own work and lose perspective." 
+
+Iteration is a process that involves coming up ideas, formulating ideas, testing those ideas, and finally if those ideas did not work then come up even more new ideas and it just keep on repeating until the perfect idea has surfaced. Iteration is very important because taking in all the elements and advice from the test players, your original idea can go from A to Z without even noticing. 
+
+I was playing puzzle yesterday and it requires a whole lot of patience and passion to be able to sit on the sofa and look for different pieces to put them together. Some design skills that are maybe important for this game is to make the pieces look harder so the player won't finish the puzzle too fast; also, choosing the correct image of the puzzle is something to take in consideration of. 
