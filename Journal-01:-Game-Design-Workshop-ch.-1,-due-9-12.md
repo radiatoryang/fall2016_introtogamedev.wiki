@@ -10,6 +10,10 @@ ADD YOUR RESPONSES BELOW; SIGN YOUR RESPONSE WITH THE NAME YOU USE IN CLASS; DO 
 
 * (example) Robert: according to the reading, a good game designer listens to their teacher and is completely obedient and reads instructions and...
 
+Kimberly: A good game developer should have the capacity to balance both ambition and willingness to embrace change. Attachment to a concept, while beneficial for morale, may easily lead to "tunnel visioning" on one's own unique concept of a game. This stubbornness directly hinders one's ability to accept critique, and ultimately, is detrimental to the game's development. The ideas of "development" and "iteration" go hand-in-hand, as going through iterations of a concept allows it to grow and develop. Making different iterations of a product or a concept is to allow it to grow into a (potentially) better version of itself. When an iteration is useful, progress is made in the developmental process. 
+
+Connect five is a game where each of the player's turns, no matter how inconsequential they may seem at the time, are crucial to the turnout of the game. Making the game rules simple enough for players of all skill levels to understand and play while still maintaining its level of strategy must have been essential to creating this game.
+
 Orlando: 
 
 A good game designer needs to be dedicated, as it is a long and at times frustrating process to design/develop a game, and open to criticism and inspiration from players and the world respectively. The concept of iteration refers to the process of designing, testing, criticizing, and refining a system. In game design terms, it can help to get the necessary feedback and results of certain mechanics and revisiting them based on things like playtesting and creating ideas or goals for a game.
