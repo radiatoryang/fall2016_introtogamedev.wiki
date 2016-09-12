@@ -76,3 +76,11 @@ A good game designer needs the ability to communicate clearly with others, the a
 Iteration is the process of repeating a design, test, and evaluation over and over again, improving upon different aspects until your game meets a given criteria. When a game undergoes the iterative process, it strives to achieve perfection.
 
 Chess is a two person game that involves strategy and tactics in order to take down your opponents defenses and ultimately win. The designers of this game probably put a great deal of thinking in movement patterns of all the pieces and the game most likely underwent multiple cycles in the iterative process. (For example, why introduce the concept of castling?)
+
+Dinesh:
+
+According to Fullerton, game designers should be “an advocate for the player,” and be able to “look at the world of games through the player’s eyes.” So, I think that some skills designers need are empathy, creativity, and focus. Empathy is important as it allows you to see from the perspective of the player and better design the game. Creativity and focus go hand-in-hand, allowing you to produce unique and enjoyable gameplay without straying too much to other aspects of the game.
+
+Iteration is the process in which you “design, test, and evaluate the results over and over again,” “each time improving upon the gameplay” until your game is at its best. There are 6 main steps in the iteration process: brainstorming, physical prototyping, presentation, software prototyping, design documentation, and production. 
+
+Basketball is a sport that tests your skill and lets you play in many ways. I’m sure a lot of iteration was done in the design of the sport; there are still rules being added, taken away, and changed to this day (like the 3-second rule, the addition of the 3-point line, etc).
