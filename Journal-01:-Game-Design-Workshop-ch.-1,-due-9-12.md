@@ -13,6 +13,7 @@ ADD YOUR RESPONSES BELOW; SIGN YOUR RESPONSE WITH THE NAME YOU USE IN CLASS; DO 
 Orlando: 
 
 A good game designer needs to be dedicated, as it is a long and at times frustrating process to design/develop a game, and open to criticism and inspiration from players and the world respectively. The concept of iteration refers to the process of designing, testing, criticizing, and refining a system. In game design terms, it can help to get the necessary feedback and results of certain mechanics and revisiting them based on things like playtesting and creating ideas or goals for a game.
+
 The Game of Life (aka LIFE) is based around taking financial risks, such as in real life, to retire with as much money as possible with an element of RNG events thrown in. Game Design skills of observation were probably important in recreating life's randomness and risk into a fun board game, as well as simplifying a complex subject like real life.
 
 Quan: 
