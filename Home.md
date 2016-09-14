@@ -1,3 +1,13 @@
+# WEEK 2
+
+### design: finish the modded Checkers ruleset with your partner
+- BRING A WRITTEN HARD COPY OR PRINT-OUT TO CLASS ON MONDAY
+- hint: meeting in-person goes MUCH FASTER than e-mail or google docs
+
+### play: Way To Go lessons #1-12 http://playgo.to/iwtg/en/, then try to beat a Level 0 AI on a 9x9 board http://www.cosumi.net/en/
+
+### read + journal: chapter 2 of Game Design Workshop
+
 # WEEK 1
 
 ### design: a personal Turtle Wushu variant for ~7-8 players... write out the COMPLETE rules on paper (!) so we can playtest them next week
