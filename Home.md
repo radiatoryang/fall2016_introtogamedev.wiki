@@ -1,7 +1,8 @@
 # WEEK 2
 
-### design: finish the modded Checkers ruleset with your partner
+### design: finish writing the modded Checkers ruleset with your partner
 - BRING A WRITTEN HARD COPY OR PRINT-OUT TO CLASS ON MONDAY
+- ORGANIZE YOUR RULES INTO SECTIONS! (Setup, How to Play, How to Win)
 - hint: meeting in-person goes MUCH FASTER than e-mail or google docs
 
 ### play: Way To Go lessons #1-12 http://playgo.to/iwtg/en/, then try to beat a Level 0 AI on a 9x9 board http://www.cosumi.net/en/
