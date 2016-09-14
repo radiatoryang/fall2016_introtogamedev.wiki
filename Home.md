@@ -6,7 +6,10 @@
 
 ### play: Way To Go lessons #1-12 http://playgo.to/iwtg/en/, then try to beat a Level 0 AI on a 9x9 board http://www.cosumi.net/en/
 
-### read + journal: chapter 2 of Game Design Workshop
+### read + journal: chapter 2 of Game Design Workshop https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-02:-GDW-ch.-2---Way-To-Go-(due-Sep-19)
+
+***
+***
 
 # WEEK 1
 
