@@ -34,6 +34,7 @@ Procedure: The player with the black pieces always starts first, then the white.
 Resources: Territories and stone pieces. 
 
 Laila:
+
 I think Go is a complex game because it involves strategic thinking. It would be difficult to win without thinking a few moves ahead. The complexity of the game increases as the board begins to fill up and you need to be more careful on where you place your next piece. 
 I did not beat the AI =/ I think this is because I wasn’t planning ahead and I was underestimating the AI.
 Players: There are two players. Rules: Turn-based game. On each turn, the player places a stone on the board. Objective: gain as much territory as possible. Boundaries: You can only play on the intersection of two lines. Procedure: Surround your opponent’s pieces to remove them from the board. Resource: Territory.
