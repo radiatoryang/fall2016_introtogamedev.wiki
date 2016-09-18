@@ -19,3 +19,16 @@ Objectives: The primary objective is to capture as much territory as you can.
 Boundaries: You cannot play outside the playing board.
 Procedure: The game is turn-based where black always plays first.
 Resources: Each player has territories and stones.
+
+Fannie 
+
+Go is complex in regards where you have to understand what your opponent is trying to do in a later move. Instead of thinking one step ahead, you have to think about the bigger picture. Also, there are endless moves that you can make compared to the game of Chess. With that in mind, it is hard to assume what moves your opponent might make. 
+
+I did not win against the AI. Overall, I think I was thinking to simply while playing the game. I wasn't planning ahead. Instead I just started placing my pieces randomly until there were a lot of white pieces. Like chess, I could not understand the concept and strategy behind the game fully. I realized how I needed to think about my moves before I do them. 
+
+Players: Max and Min of 2 players
+Rules: Once you placed a stone down, you cannot move it. 
+Objectives: Capture as many pieces/territories compared to your opponent. 
+Boundaries: You can only play on the board and on the points where the vertical and horizontal lines meet. 
+Procedure: The player with the black pieces always starts first, then the white. Each player makes one moves and switches back and forth. 
+Resources: Territories and stone pieces. 
