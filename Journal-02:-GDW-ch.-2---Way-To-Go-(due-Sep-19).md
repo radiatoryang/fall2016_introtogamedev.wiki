@@ -125,3 +125,17 @@ Go is a simple game in its design. The rules aren’t complicated or difficult t
 I didn’t win against the AI. I think it was mainly because I was way too aggressive with my strategy. Playing against level 0 AI, I didn’t think that they would be that intelligent. So, I placed my pieces pretty aggressively trying to capture multiple pieces at once. It didn’t work out that well for me…
 	
 In Go, the players are white and black. The rules are simple (you place pieces at the intersections of the lines, you capture enemy pieces by surrounding them, you can’t place your pieces in suicidal positions unless they allow you to capture enemy pieces). The objective is to control the board by making your territory larger than your opponents. The boundaries are the horizontal and vertical lines; they limit where you’re allowed to play. The main procedures are to place your pieces at the intersections of the lines. Lastly, the resources are your pieces (and in a way, the territory you control). 
+
+Jonatan Wu
+
+Go is a complex yet simple game, in the fact that the rules and boundaries make it complex enough that each player must remember. One such rule is that both players cannot suicide of intentional kill their pieces, or another that restricts infinite moves. However the basis of Go is very simple, play on the intersections and try to capture your opponent, even still Go allows both players a wide variety of moves as the board size increases. With such seer freedom, both players cannot predict exactly how each player might play their pieces.
+
+I lost to the AI...I didn't plan ahead, but even if I did; it was still an AI.
+
+Players: Two Players
+Rules: Simple rules, but a whole lot of them.
+Objectives: To capture all your opponent's pieces.
+Boundaries: The board, the intersecting lines, and limited number of pieces.
+Procedures: Each Player places a Go piece along the intersecting lines of the board, trying to force a move or plan a trap.
+Resources: Limited amount of Go pieces per player.
+
