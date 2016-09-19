@@ -52,3 +52,16 @@ I think Go is a complex game because it involves strategic thinking. It would be
 I did not beat the AI =/ I think this is because I wasn’t planning ahead and I was underestimating the AI.
 Players: There are two players. Rules: Turn-based game. On each turn, the player places a stone on the board. Objective: gain as much territory as possible. Boundaries: You can only play on the intersection of two lines. Procedure: Surround your opponent’s pieces to remove them from the board. Resource: Territory.
 
+Saif:
+
+Go is a deceptively simple game when it is, in fact, complex. Scattering pieces randomly on the board will not give you an advantage over the other player; you will need to think a couple moves ahead. You want to minimize your losses as much as possible while also trying to play offensively as well. I thought the most interesting part of the lessons were the eyes and how you can prevent the opponent from making any further plays.
+
+I played a couple games and only won against the AI once. I believe it took so many tries because I wasn't thinking ahead and the AI is programmed to think a couple moves ahead.
+
+Formal elements:
+Players: This is 2 player game
+Rules: To capture your opponent's territory, you must surround your opponents pieces with your own
+Objectives: To claim as much territory as possible
+Boundaries: Cannot place pieces beyond the board
+Procedures: This is a turn-based game where players place one piece every turn
+Resources: The amount of territory you have
