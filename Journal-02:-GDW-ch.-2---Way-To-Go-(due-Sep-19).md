@@ -104,3 +104,9 @@ Objectives - Try to take over the opponent's pieces by enclosing their pieces.
 Boundaries - Cannot place pieces outside of the board.
 Procedures - Turn based strategy.
 Resources - Each player could only place one piece each turn.
+
+Dinesh:
+
+        Go is a simple game in its design. The rules aren’t complicated or difficult to understand. However, I think Go has the potential to be complex in the way that it’s played. The various strategies (such as setting traps for the other player or baiting them to attack) give the game the potential to be complex. Each move carries great importance, as they can be defensive or offensive maneuvers that your opponent must react to. 
+	I didn’t win against the AI. I think it was mainly because I was way too aggressive with my strategy. Playing against level 0 AI, I didn’t think that they would be that intelligent. So, I placed my pieces pretty aggressively trying to capture multiple pieces at once. It didn’t work out that well for me…
+	In Go, the players are white and black. The rules are simple (you place pieces at the intersections of the lines, you capture enemy pieces by surrounding them, you can’t place your pieces in suicidal positions unless they allow you to capture enemy pieces). The objective is to control the board by making your territory larger than your opponents. The boundaries are the horizontal and vertical lines; they limit where you’re allowed to play. The main procedures are to place your pieces at the intersections of the lines. Lastly, the resources are your pieces (and in a way, the territory you control). 
