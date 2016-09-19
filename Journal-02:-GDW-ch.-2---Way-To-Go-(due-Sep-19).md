@@ -9,14 +9,14 @@ add journals below here
 
 Kimberly:
 Go is a complex game with simple, easy-to-understand rules. Go's complexity comes from the countless numbers of moves each player can make at a given moment. Because the board is generally quite large, and will take quite a number of moves to go by until the board is populated enough to see what's going on, a part of its difficulty is derived from how it may not be clear what will happen from the start. However, this is not to take away from the importance of how a player spends each turn. Every individual turn that a player makes has great effects on the turnout of the game, though it may not seem so in the "early game."
-I've lost against the AI when I've played. As mentioned earlier, I have found it to be difficult to apply a strategy in the early game, and that will often lead to my demise. 
-**Formal elements: **
+I've lost against the AI when I've played. As mentioned earlier, I have found it to be difficult to apply a strategy in the early game, and that will often lead to my demise.** 
+Formal elements:
 Players: This is a two-player game.
-Rules: 
-Objectives:
-Boundaries:
-Procedures:
-Resources:
+Rules: Players may only place stones on points where the grid lines intersect.
+Objectives: The objective of the game is to "surround" your opponent's pieces.
+Boundaries: A boundary of the game is that you may not move beyond the board.
+Procedures: Players take turns placing one stone at a time.
+Resources: The stones one of the players' resources.
 
 Orlando
 
