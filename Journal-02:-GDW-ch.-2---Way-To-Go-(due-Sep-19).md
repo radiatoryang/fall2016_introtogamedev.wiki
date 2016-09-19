@@ -164,3 +164,13 @@ Objectives: to have most territory on the board
 Boundaries: the board
 Procedures: take turns between the playera
 Resources: black and white pieces
+
+Harvey:
+Go is a complex game because this game requires a lot of thinking and strategizing to beat your opponent. In order to win the game, you have to have knowledge about the game and a lot of patience. Without patience, you will put down the pieces too quickly, then the opponent will easily take your pieces and win the game. Even though it might seem like a simple game, a lot of designing skills went into making this game. This game is not based on luck. it is purely on skill. Many board games have a dice, so it has a little bit of luck in the game. However, this game involved thinking and patience, just like chess and checkers.
+I played against the AI, but I did not win because I believe that even though I was a little patient, the AI knew how to play the game more than I did. Because I am a beginner and even though I understood how to play the game by following the tutorials, I still had trouble capturing the AI pieces because I did not think ahead and think about what the AI is going to do. Even though I would think, the AI would somehow knew what I was doing and always did counter plays, which made me lose pieces and eventually lose the game.
+
+Rules - Capture a piece by surrounding a piece with your pieces on all 4 sides.
+Objectives - Have more territory than the opponent.
+Boundaries - The board.
+Procedures - Take turns putting pieces on the board.
+Resources - The pieces.
