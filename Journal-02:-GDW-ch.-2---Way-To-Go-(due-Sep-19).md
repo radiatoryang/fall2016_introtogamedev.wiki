@@ -70,3 +70,15 @@ Calvin:
 
 Go is a complex game because it involves thinking ahead as you play. If you make one wrong move, it could cost you the victory. You have to be able to surround your opponent’s pieces before getting surrounded yourself. I did not win against the AI because I was getting outplayed. I wasn’t able to think ahead and surround the bot in time before it got to my pieces. Players: There are two players in Go. Rules: You must surround opposing pieces from all cardinal sides. Objectives: To take over your opponent’s area and gain as much area as possible. Boundaries: The board. Procedures: Turn based game where each player places one stone down. Resources: Stones and territories. 
 
+Kevin:
+
+The complexity of Go is massive, due to the number of moves a player can do at any given turn. On a 19-by-19 board, every move in the early stage has a massive variety of the 361 squared intersections. This also means that an actual game could be the same amount of turns to put each piece.
+I lost against COSUMI’s AI. I lost too much territory, unable to guard and reinforce my sections, and losing pieces by getting outsmarted by the AI in an attempt to capture its pieces.
+Formal Elements:
+This is a competitive two-player game.
+Rule, place pieces in allowable areas.
+Objective of the game is to control more territory than the enemy.
+Pieces are bound to the board.
+Procedure to play is to surround enemy pieces in order to clear them off the board.
+Resources are the limited piece per turn.
+
