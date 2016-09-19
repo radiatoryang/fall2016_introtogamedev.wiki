@@ -7,6 +7,17 @@
 add journals below here
 ***
 
+Kimberly:
+Go is a complex game with simple, easy-to-understand rules. Go's complexity comes from the countless numbers of moves each player can make at a given moment. Because the board is generally quite large, and will take quite a number of moves to go by until the board is populated enough to see what's going on, a part of its difficulty is derived from how it may not be clear what will happen from the start. However, this is not to take away from the importance of how a player spends each turn. Every individual turn that a player makes has great effects on the turnout of the game, though it may not seem so in the "early game."
+I've lost against the AI when I've played. As mentioned earlier, I have found it to be difficult to apply a strategy in the early game, and that will often lead to my demise. 
+**Formal elements: **
+Players: This is a two-player game.
+Rules: 
+Objectives:
+Boundaries:
+Procedures:
+Resources:
+
 Orlando
 
 Go is a complex game masked by a simple appearance. It's rules, which include taking territory and other pieces, allows for strategic play that is simple to learn, but hard to master. Certain techniques taught in the tutorial brought light to how certain panicked actions can lead to the downfall of the player. The game allows the opponent to manipulate the actions of the other player into his or her own win through clever placement of pieces, use of the edges, and use of moves such as the "ladder" or "eyes"
