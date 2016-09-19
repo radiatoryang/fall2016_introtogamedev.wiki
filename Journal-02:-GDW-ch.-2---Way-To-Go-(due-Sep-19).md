@@ -59,9 +59,9 @@ Go is a deceptively simple game when it is, in fact, complex. Scattering pieces 
 I played a couple games and only won against the AI once. I believe it took so many tries because I wasn't thinking ahead and the AI is programmed to think a couple moves ahead.
 
 Formal elements:
-Players: This is 2 player game
-Rules: To capture your opponent's territory, you must surround your opponents pieces with your own
-Objectives: To claim as much territory as possible
-Boundaries: Cannot place pieces beyond the board
-Procedures: This is a turn-based game where players place one piece every turn
-Resources: The amount of territory you have
+Players: This is 2 player game.
+Rules: To capture your opponent's territory, you must surround your opponents pieces with your own.
+Objectives: To claim as much territory as possible.
+Boundaries: Cannot place pieces beyond the board.
+Procedures: This is a turn-based game where players place one piece every turn.
+Resources: The amount of territory you have.
