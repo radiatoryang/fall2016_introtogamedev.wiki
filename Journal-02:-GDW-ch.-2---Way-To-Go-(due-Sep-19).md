@@ -65,3 +65,8 @@ Objectives: To claim as much territory as possible.
 Boundaries: Cannot place pieces beyond the board.
 Procedures: This is a turn-based game where players place one piece every turn.
 Resources: The amount of territory you have.
+
+Calvin:
+
+Go is a complex game because it involves thinking ahead as you play. If you make one wrong move, it could cost you the victory. You have to be able to surround your opponent’s pieces before getting surrounded yourself. I did not win against the AI because I was getting outplayed. I wasn’t able to think ahead and surround the bot in time before it got to my pieces. Players: There are two players in Go. Rules: You must surround opposing pieces from all cardinal sides. Objectives: To take over your opponent’s area and gain as much area as possible. Boundaries: The board. Procedures: Turn based game where each player places one stone down. Resources: Stones and territories. 
+
