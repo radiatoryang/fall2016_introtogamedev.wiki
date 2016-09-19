@@ -8,8 +8,11 @@ add journals below here
 ***
 
 Adrienne
+
 Go appears to simple, but is a complex game because it requires many strategies and predicting your opponent's movements in order to win. It's hard to tell what is going on at first because the pieces are so scattered which is why it's necessary to think a few steps ahead. The placement of each piece is actually very important since one wrong move can end up costing you some pieces.
+
 I didn't win against the AI because I didn't think ahead and try to think of where I should place my pieces in order to surround the AI's pieces. The AI captured many of my pieces before I even realized that I was surrounded. I tried to take the AI's pieces little by little but the AI took many of my pieces in one sweep.
+
 Players: 2 player competitive play. 
 Rules: Pieces can only be placed on the board where the lines intersect. 
 Objectives: Make your territory large so you won't get surrounded by your opponent. 
