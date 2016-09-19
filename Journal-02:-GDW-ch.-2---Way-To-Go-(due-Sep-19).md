@@ -93,3 +93,15 @@ Pieces are bound to the board.
 Procedure to play is to surround enemy pieces in order to clear them off the board.
 Resources are the limited piece per turn.
 
+David:
+
+GO is a very complex game but with very simple rules.  Try to enclose your opponent's pieces with your own.  Sounds simple enough, but when there are turns involved and all these different strategies make GO challenging, it becomes a very complex game.  One needs to think certain moves ahead of him/her in order to predict and execute moves that will eventually benefit the player.  Also exceptions adds another layer of complexity to the game.
+Even though I practiced step by step on the website, it was my first time playing GO and playing against an AI that makes all the unexpected moves was very challenging.  And my first strategy to the game was to make a move, and see where that move leads the game.  I failed to look ahead and plan according to that.
+Formal Elements in Go: 
+Players - 1 vs. 1
+Rules - Place each piece in the intersect of 2 lines.
+Objectives - Try to take over the opponent's pieces by enclosing their pieces.
+Boundaries - Cannot place pieces outside of the board.
+Procedures - Turn based strategy.
+Resources - Each player could only place one piece each turn.
+
