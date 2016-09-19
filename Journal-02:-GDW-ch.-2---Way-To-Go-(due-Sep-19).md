@@ -139,3 +139,15 @@ Boundaries: The board, the intersecting lines, and limited number of pieces.
 Procedures: Each Player places a Go piece along the intersecting lines of the board, trying to force a move or plan a trap.
 Resources: Limited amount of Go pieces per player.
 
+Matthew:
+
+Go is a simple game in terms of what you can do in-game, but complex in terms of depth and strategy. The only requirement is knowing how to place a piece on the board. However, you have to look a few moves ahead because immediate relief for your pieces might cost you the game later. 
+
+I didn’t win against the AI because I played for more territory, not for more pieces captured. I had more pieces on the board than the AI, but it won due to more points. (not really sure how the points system works).
+
+Players: competitive 2 player game
+Rules: place pieces only on the intersections of horizontal and vertical lines
+Objectives: to control more territory than your opponent
+Boundaries: the board
+Procedures: take turns placing pieces on the board
+Resources: pieces
