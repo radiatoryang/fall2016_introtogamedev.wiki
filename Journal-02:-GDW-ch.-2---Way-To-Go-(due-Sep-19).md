@@ -7,6 +7,16 @@
 add journals below here
 ***
 
+Adrienne
+Go appears to simple, but is a complex game because it requires many strategies and predicting your opponent's movements in order to win. It's hard to tell what is going on at first because the pieces are so scattered which is why it's necessary to think a few steps ahead. The placement of each piece is actually very important since one wrong move can end up costing you some pieces.
+I didn't win against the AI because I didn't think ahead and try to think of where I should place my pieces in order to surround the AI's pieces. The AI captured many of my pieces before I even realized that I was surrounded. I tried to take the AI's pieces little by little but the AI took many of my pieces in one sweep.
+Players: 2 player competitive play. 
+Rules: Pieces can only be placed on the board where the lines intersect. 
+Objectives: Make your territory large so you won't get surrounded by your opponent. 
+Boundaries: Pieces can only be placed on the board. 
+Procedures: The players take turns placing one of their stones at a time on the board. 
+Resources: The player's territories and pieces.
+
 Kimberly:
 Go is a complex game with simple, easy-to-understand rules. Go's complexity comes from the countless numbers of moves each player can make at a given moment. Because the board is generally quite large, and will take quite a number of moves to go by until the board is populated enough to see what's going on, a part of its difficulty is derived from how it may not be clear what will happen from the start. However, this is not to take away from the importance of how a player spends each turn. Every individual turn that a player makes has great effects on the turnout of the game, though it may not seem so in the "early game."
 I've lost against the AI when I've played. As mentioned earlier, I have found it to be difficult to apply a strategy in the early game, and that will often lead to my demise.** 
