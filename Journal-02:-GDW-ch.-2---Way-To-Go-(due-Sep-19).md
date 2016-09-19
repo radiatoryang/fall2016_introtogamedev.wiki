@@ -151,3 +151,16 @@ Objectives: to control more territory than your opponent
 Boundaries: the board
 Procedures: take turns placing pieces on the board
 Resources: pieces
+
+Tiffany:
+
+Go is nor a simple or a complicated game. Some can say Go is a simple game because of its rules and what it allows you to do; however, it is also a very challenging game because despite of its simplicity there are a lot of tricks to win your opponent. 
+
+I didnt win the AI because I put down my pieces down too fast therefore I did not think three steps ahead and when I placed my piece down I learned that I have made a mistake. This happened several times throughout the game. 
+
+Players: 2 players competing each other
+Rules: place pieces only on the intersection of lines and no 'suicide' movements are allowed 
+Objectives: to have most territory on the board
+Boundaries: the board
+Procedures: take turns between the playera
+Resources: black and white pieces
