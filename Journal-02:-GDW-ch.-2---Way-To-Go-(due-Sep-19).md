@@ -7,6 +7,19 @@
 add journals below here
 ***
 
+Orlando
+
+Go is a complex game masked by a simple appearance. It's rules, which include taking territory and other pieces, allows for strategic play that is simple to learn, but hard to master. Certain techniques taught in the tutorial brought light to how certain panicked actions can lead to the downfall of the player. The game allows the opponent to manipulate the actions of the other player into his or her own win through clever placement of pieces, use of the edges, and use of moves such as the "ladder" or "eyes"
+
+I lost to the AI. I think it was mostly due to the fact that I was trying to do big territorial plays to capture larger portions of the AI's pieces, while not realizing that the AI was whittling my pieces down bit by bit until it amassed too large of a territory claim for me to handle.
+
+Players: Two players (Competitive)
+Rules: You may place a piece from your side on the vertices of the grid and can surround the opponents pieces completely to defeat them. The winner is chosen based on who has more territory at the end of the game or if the other player decides to concede.
+Objectives: Claim the most territory with your pieces and surround the opponent's pieces completely to defeat them and have a better chance at having the most territory at the end.
+Boundaries: You cannot place pieces on anywhere but the vertices of the grid. Once pieces completely surround an area to the point that the opposing pieces can't occupy the space without getting captured, that area can't have any of the opposite color pieces inside of it.
+Procedures: Players take turns placing their black or white pieces on the vertices of the grid.
+Resources: The pieces and the territory are the main resources of the game.
+
 Quan
 
 Go is a complex game because there are so many strategies involved in each play. You have to play several moves ahead so that you can minimize the amount of territory lost and maximize territory gained. You also have to be consistently vigilant and observant because there are some plays the opponent can make that can make all the strategies you have moot, no matter how many moves you planned ahead.
