@@ -1,3 +1,24 @@
+# WEEK 3
+
+### design: finish designing and writing a *COMPLETE* ruleset with your group
+- name of game, name of developers
+- what AESTHETIC were you assigned?
+- how many PLAYERS? how are they organized? (2v2?)
+- what MATERIALS do we need to play?
+- how do we SETUP the game?
+- what is the general GOAL of the game?
+- HOW TO PLAY? what does a player do on their turn?
+- what are the possible OUTCOMES for the game to end?
+- analyze: what DYNAMICs are in your game?
+
+### be ready to playtest next Monday
+
+### read and journal: the MDA framework https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-03:-MDA,-due-Sep-26
+
+***
+***
+
+
 # WEEK 2
 
 ### design: finish writing the *COMPLETE* modded Checkers ruleset with your partner
