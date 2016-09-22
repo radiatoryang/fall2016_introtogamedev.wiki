@@ -1,15 +1,18 @@
 # WEEK 3
 
+### meet as a group to finish your lab assignment... just do your best to match the theme
+- I highly recommend meeting IN REAL-LIFE for 1-2 hours to get this done... meeting solely over google docs or skype will make your meeting drag on for a very long time
+
 ### design: finish designing and writing a *COMPLETE* ruleset with your group
 - name of game, name of developers
 - what AESTHETIC were you assigned?
-- how many PLAYERS? how are they organized? (2v2?)
+- how many PLAYERS? (3-4) how are they organized? (2v2?)
 - what MATERIALS do we need to play?
 - how do we SETUP the game?
 - what is the general GOAL of the game?
 - HOW TO PLAY? what does a player do on their turn?
 - what are the possible OUTCOMES for the game to end?
-- analyze: what DYNAMICs are in your game?
+- analyze: what DYNAMICs are in your game? (see MDA reading)
 
 ### be ready to playtest next Monday
 
