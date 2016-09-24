@@ -30,3 +30,19 @@ Dynamics: Transferring between trains at important stops to save time and money.
 Aesthetics: Anxiety to catch the train before it leaves, desperation when trains arrive late, relief when arriving to stop on time. 
 
 
+Kevin:
+
+_Mechanics_ are components that define actions. Game designers explore different mechanics that have the potential for dynamic pleasures, which would lead into aesthetic experiences. These components do not define how fun a game is. 
+_Dynamics_ are systems of the game mechanics that create possible aesthetics. This system is connection from mechanics to aesthetics. Game designers arrange their established game mechanics to form systems that players can consciously experience emotions through a “feedback system”.
+_Aesthetics_ are social traits that the game has the player explore. Games deliver an aesthetic experience to players, full of emotions and social interactions that makes players experience the “fun” of the game.
+
+Examples of dynamics:
+•	Pressure from time
+•	Difficulty from playing against an opponent
+•	Comfort from playing with an ally
+•	Proof of existence from constructing parts of a world
+
+Taking the subway.
+Mechanics: waiting for the train, transportation by train, delays on the train
+Dynamics: Pressure for time because of train delays
+Aesthetics: Discovery of train paths and scenery (when its aboveground), Challenge of train delays
