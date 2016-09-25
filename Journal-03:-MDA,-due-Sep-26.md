@@ -16,7 +16,7 @@ The first example of dynamics is "bluffing" which was mentioned when describing 
 Cell or Thief is the third example where players can purchase or earn weapons. 
 Writing a Paper - M: Laptop or Computer, Topic of paper, Resources; D: Researching on resources and topic using library, interviews, or online database. A: Knowledgable, Joy, Anger, or Frustration when you are writing it and Stress if you write it last minute, Satisfaction when you finish it. 
 
-Quanhao: 
+Quan: 
 Mechanics:  The basic actions and controls a player has.
 Dynamics: Advanced actions that are learned from interacting with the mechanics.
 Aesthetics: The emotional response a player experiences from playing a game.
