@@ -46,3 +46,13 @@ Taking the subway.
 Mechanics: waiting for the train, transportation by train, delays on the train
 Dynamics: Pressure for time because of train delays
 Aesthetics: Discovery of train paths and scenery (when its aboveground), Challenge of train delays
+
+David:
+	Mechanics – Actions, choices, controls, and behaviors that can be made by a player that affects the gameplay. 
+	Dynamics – The actions (series of choices of action), that a player makes that would determine the outcome of the game, as well as the input and the output of other players as well as him/herself.  For example, choosing to upgrade your equipment when you have enough money or choosing which equipment to purchase is considered to be the Dynamics aspect of a game.  Also choosing to play a team game or not could be dynamic aspect.
+	Aesthetics – The emotional responses that drive players into playing the game.
+Texting someone
+	M – Opening phone and typing onto the phone.
+	D – Choosing what to say, choosing when to send it.
+	A – When you text someone you like, you get the sense of love.
+
