@@ -14,7 +14,9 @@ add responses below here
 Orlando:
 
 Mechanics are the bits and pieces of a game that determine boundaries, rules, and what the player can and cannot interact with. An example of this could be moves being limited to certain character classes in a game. Dynamics are the choices players make that can differ from other players. They use the system of the game to fit their playstyles and strategies within any game. An example could be using different equipment from other players in a cooperative or competitive game. Aesthetics are the resulting feelings that players feel after playing the game. An example could be feeling exhilarated or intelligent during action-oriented and tactical games.
+
 Throughout the paper, 3 examples of dynamics given are expression, either through the use of equipping gear or constructing worlds, fellowship, which is the the way players interact with others in team-based games, and challenge, which is created through the introduction of time pressure or players working against each other.
+
 An everyday activity one might have such as eating can have this system of MDA. The mechanics being the food in front of the eater, the utensils, and the drink. Dynamics include the choice of what to eat first, asking for seconds, and whether the person mixes the food together manually in some way. The aesthetics mainly involve satisfaction from the person's hunger and joy/ bliss from the taste of the food.
 
 Fannie: Mechanics- It is the actions that produces gameplay. Dynamics- behavioral inputs/outputs of the players based on the mechanics of the game. Aesthetics- The response that the game evokes. 
