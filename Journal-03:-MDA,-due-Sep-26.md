@@ -67,3 +67,8 @@ Texting someone
 Saif:
 
 Mechanics are the functionality of a game and the actions you are able to perform within a game. Dynamics are the strategies that players may develop by taking advantage of mechanics and how they interact with other players. Aesthetics is the emotional response that one feels from playing the game. One example of a dynamic comes from a strategic military simulation where players can develop tactics and techniques for stealthy movement and deceptive behavior. Another dynamic comes from general card games where the technique of bluffing emerges. The last dynamic example comes from ordinary FPS games where a players can develop a habit of camping and sniping. The everyday activity I am analyzing is shopping at a supermarket. Mechanics: Pushing the shopping cart down an aisle. Dynamics: Avoiding other shopping carts by hugging the sides of the aisle. Aesthetics: Frustration from the guy that doesn't move his shopping cart even though he is clearly blocking the way.
+
+Laila
+
+Mechanics of a game are the components of a game, like specific actions a player can take. Dynamics of a game are the results of the player’s interactions with the mechanics of a game. The aesthetic is the way a player feels playing the game. An example of a dynamic is the concept of bluffing in a card game. Another is the ability to develop the technique of stealth movement in shooting games. A third dynamic is the idea of adding a time limit to a game. 
+Going to the movies: the mechanics involve sitting in a chair, watching the movie. The dynamics might be finding a center seat and eating popcorn. The aesthetic will hopefully be enjoyment.
