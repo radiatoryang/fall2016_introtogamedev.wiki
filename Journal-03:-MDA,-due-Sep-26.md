@@ -96,3 +96,9 @@ Building a furniture:
 M- hammering the nails into the wood, putting pieces together, throwing the trash away, figuring out the way where each pieces go
 D- the weight of the pieces, the confusion on the instructions
 A- tedious, tiresome, frustrating, confused 
+
+Jonatan
+
+The MDA Framework represents a methodology in which game designers and play testers/consumers formalize a foundation of how games are consumed. Given by it's separate components M - For Mechanics, D - For Dynamics, and A - For Aesthetics.Each represents an element of Game behavior in which the consumers and game designers have to encounter. Mechanics are the bound set of restrictions and set rules that dictate the game, Dynamics is the fluidity of those set boundaries, and the effects of how might the game play, and lastly Aesthetics is the emotional response which the players feel whilst engaged in a game.
+
+One Example of MDA at work is taking a photograph. The Mechanics are a given, the camera's own limits, the lens and functions. The Dynamic is choosing ISO, Aperature, Shutter Speed, Setting up the shot, Framing and composition, all elements outside of the camera. Aesthetics would be the judgment of a photographer, the challenge of a shot, or just the interaction between subject and photographer. 
