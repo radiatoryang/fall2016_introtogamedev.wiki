@@ -81,6 +81,8 @@ Mechanics of a game are the components of a game, like specific actions a player
 Dinesh
 
 M stands for mechanics, which represent the actual components of the game. This includes all of the different actions and controls that are available to the player. D stands for dynamics, are aspects of the game that affect the way that it is played and experienced. According to Hunicke’s article, they “work to create aesthetic experiences.” Lastly, the A stands for aesthetics, which describes the emotions and feelings that the game invokes in its players. 
-	One example of dynamics given in the paper is sharing information between certain players. This dynamic in a game promotes the aesthetic of fellowship. Other dynamics described include “time pressure and opponent play,” which promote the aesthetic of challenge. 
-	Riding the train to class: M – swiping MetroCard, waiting for train, looking for a seat, standing, waiting. D – Train delays, crowded cars, not finding seats, being stuck with annoying passengers, getting on nasty cars, worrying about getting to class on time. A – misery, frustration, boredom, exhaustion, disgust.
+	
+One example of dynamics given in the paper is sharing information between certain players. This dynamic in a game promotes the aesthetic of fellowship. Other dynamics described include “time pressure and opponent play,” which promote the aesthetic of challenge. 
+	
+Riding the train to class: M – swiping MetroCard, waiting for train, looking for a seat, standing, waiting. D – Train delays, crowded cars, not finding seats, being stuck with annoying passengers, getting on nasty cars, worrying about getting to class on time. A – misery, frustration, boredom, exhaustion, disgust.
 
