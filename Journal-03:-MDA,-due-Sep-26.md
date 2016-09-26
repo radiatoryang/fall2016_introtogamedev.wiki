@@ -10,6 +10,10 @@
 ***
 add responses below here
 ***
+Kimberly:
+In the context of the "MDA Framework," M stands for "mechanics," referring to the rules and constraints that dictate how gameplay should go. D stands for "dynamics," which is how players interact with the game, given the mechanics. A stands for "aesthetics," which is how the game is perceived and understood by the player.
+To break down the act of having a conversation with a friend within the MDA framework, one may note that the aesthetics of the task to be fellowship, expression, and discovery. The mechanics include talking, tone of voice, volume, and language. Some dynamics that come into play is to adjust one's tone, volume, and vocabulary depending on the situation.
+
 
 Orlando:
 
