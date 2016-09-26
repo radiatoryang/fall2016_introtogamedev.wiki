@@ -115,3 +115,7 @@ Examples of dynamics: challenge due to time pressure and opponent play, fellowsh
 
 Drinking a glass of water: M – lifting the cup slowly. D – weight of the cup, risk of water spilling. A – cautious, sadness if water spilled, relief if water did not spill 
 
+Adrienne:
+M stands for mechanics which are the actions that the player can do and the constraints that limit the player from doing certain actions. D stands for dynamics which is how the gameplay will occur based on the actions the player is allowed to do. A stands for aesthetics which are the emotions that the player feels when playing the game. 
+Examples include how players can bluff in card games, how players can camp in shooter games, and also how players can take over the whole board (buy all properties) in monopoly.
+Playing a mobile game: M: Open the app on your phone. D - Playing the game and getting on the leaderboards if a high score is achieved. A: Joy when you see your name on the leaderboard or when you win the game.
