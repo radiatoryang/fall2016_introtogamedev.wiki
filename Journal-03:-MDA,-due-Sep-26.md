@@ -106,3 +106,12 @@ One Example of MDA at work is taking a photograph. The Mechanics are a given, th
 Calvin
 
 M stands for Mechanics, which is the restrictions of the games such as rules and boundaries. D stands for dynamics, which is the player’s interaction with the game during playing and seeing how those mechanics affect the experience. Aesthetics is what the player takes away from the game such as experience or feelings of accomplishment or failure. Some examples of “dynamics” that they give throughout the paper include: interacting with several characters at once, the ability to earn or purchase powerful weapons and spy equipment, and bluffing. An everyday activity in terms of MDA could be going to the supermarket. M: Shopping list. D: Going down the aisles to shop for necessary items. A: Finishing the shopping and feeling accomplished. 
+
+Matthew:
+
+Mechanics are the actions and behaviors that players do to affect the game. The players have this sort of control because the game allows them. Dynamics are the changes in the gameplay due to player input. Aesthetics are how players interact with the game based on their emotions. 
+
+Examples of dynamics: challenge due to time pressure and opponent play, fellowship due to information sharing amongst team members, and expression due to individuals leaving their marks. 
+
+Drinking a glass of water: M – lifting the cup slowly. D – weight of the cup, risk of water spilling. A – cautious, sadness if water spilled, relief if water did not spill 
+
