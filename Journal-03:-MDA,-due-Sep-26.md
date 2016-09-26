@@ -71,5 +71,4 @@ Mechanics are the functionality of a game and the actions you are able to perfor
 Laila
 
 Mechanics of a game are the components of a game, like specific actions a player can take. Dynamics of a game are the results of the player’s interactions with the mechanics of a game. The aesthetic is the way a player feels playing the game. An example of a dynamic is the concept of bluffing in a card game. Another is the ability to develop the technique of stealth movement in shooting games. A third dynamic is the idea of adding a time limit to a game. 
-
-Going to the movies: the mechanics involve sitting in a chair, watching the movie. The dynamics might be finding a center seat and eating popcorn. The aesthetic will hopefully be enjoyment.
+ Going to the movies: the mechanics involve sitting in a chair, watching the movie. The dynamics might be finding a center seat and eating popcorn. The aesthetic will hopefully be enjoyment.
