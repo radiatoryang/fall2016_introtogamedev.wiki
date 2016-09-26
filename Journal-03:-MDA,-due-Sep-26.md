@@ -86,3 +86,13 @@ One example of dynamics given in the paper is sharing information between certai
 	
 Riding the train to class: M – swiping MetroCard, waiting for train, looking for a seat, standing, waiting. D – Train delays, crowded cars, not finding seats, being stuck with annoying passengers, getting on nasty cars, worrying about getting to class on time. A – misery, frustration, boredom, exhaustion, disgust.
 
+Tiffany 
+
+MDA stands for "Mechanics", "Dynamics", and "aesthetics". Mechanics is the objects or rules that build up the game; without those elements the game would not be complete. Dynamics is the elements that create the experience that the players can experience within the game. Lastly, aesthetics are the adjectives that describe how and what the game is. 
+
+The three examples of dynamics that the author gave us in the paper are "time pressure", "sharing information", and "supplying winning conditions that are more difficult to achieve alone". They are all the elements that can create the feeling a player can feel throughout the game. 
+
+Building a furniture: 
+M- hammering the nails into the wood, putting pieces together, throwing the trash away, figuring out the way where each pieces go
+D- the weight of the pieces, the confusion on the instructions
+A- tedious, tiresome, frustrating, confused 
