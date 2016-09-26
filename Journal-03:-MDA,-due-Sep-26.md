@@ -77,3 +77,10 @@ Laila
 
 Mechanics of a game are the components of a game, like specific actions a player can take. Dynamics of a game are the results of the player’s interactions with the mechanics of a game. The aesthetic is the way a player feels playing the game. An example of a dynamic is the concept of bluffing in a card game. Another is the ability to develop the technique of stealth movement in shooting games. A third dynamic is the idea of adding a time limit to a game. 
  Going to the movies: the mechanics involve sitting in a chair, watching the movie. The dynamics might be finding a center seat and eating popcorn. The aesthetic will hopefully be enjoyment.
+
+Dinesh
+
+M stands for mechanics, which represent the actual components of the game. This includes all of the different actions and controls that are available to the player. D stands for dynamics, are aspects of the game that affect the way that it is played and experienced. According to Hunicke’s article, they “work to create aesthetic experiences.” Lastly, the A stands for aesthetics, which describes the emotions and feelings that the game invokes in its players. 
+	One example of dynamics given in the paper is sharing information between certain players. This dynamic in a game promotes the aesthetic of fellowship. Other dynamics described include “time pressure and opponent play,” which promote the aesthetic of challenge. 
+	Riding the train to class: M – swiping MetroCard, waiting for train, looking for a seat, standing, waiting. D – Train delays, crowded cars, not finding seats, being stuck with annoying passengers, getting on nasty cars, worrying about getting to class on time. A – misery, frustration, boredom, exhaustion, disgust.
+
