@@ -9,7 +9,7 @@
 - but meet for 2-3 hours in REAL-LIFE to make your prototype
 - do NOT make it look nice, just make it functional and make it work!
 
-### reading + journal: Game Design Workshop ch. 3
+### reading + journal: Game Design Workshop ch. 3 https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-04:-GDW-ch.-3,-due-Oct-3
 
 # WEEK 3
 
