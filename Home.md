@@ -4,7 +4,7 @@
 - 3-4 players
 - NOT too simple, NOT too complicated
 
-### meet as a group to create your FIRST CRAPPY PROTOTYPE
+### meet as a group to create your FIRST CRAPPY PROTOTYPE... we will playtest on Monday!
 - join the class Slack to collaborate better with your group https://fall2016intro.slack.com/
 - but meet for 2-3 hours in REAL-LIFE to make your prototype
 - do NOT make it look nice, just make it functional and make it work!
