@@ -1,15 +1,20 @@
 # WEEK 4
 
-### begin midterm project: make a track board game (a game where players move pieces around on a board) for ages 6-99
-- 3-4 players
-- NOT too simple, NOT too complicated
+## reading + journal: Game Design Workshop ch. 3 https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-04:-GDW-ch.-3,-due-Oct-3
 
-### meet as a group to create your FIRST CRAPPY PROTOTYPE... we will playtest on Monday!
+## meet as a group to create your FIRST CRAPPY PROTOTYPE... we will playtest on Monday!
 - join the class Slack to collaborate better with your group https://fall2016intro.slack.com/
 - but meet for 2-3 hours in REAL-LIFE to make your prototype
 - do NOT make it look nice, just make it functional and make it work!
 
-### reading + journal: Game Design Workshop ch. 3 https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-04:-GDW-ch.-3,-due-Oct-3
+### midterm project: make a track board game (a game where players move pieces around on a board) for ages 6-99
+- 3-4 players
+- NOT too simple, NOT too complicated
+- BANNED THEMES / TOPICS: military, zombies, fantasy (dragons, orcs, etc.), sci-fi (spaceships, star wars), anime, comic books, any licensed property... this is all well-trod territory in games already, we don't need anymore
+
+
+***
+***
 
 # WEEK 3
 
