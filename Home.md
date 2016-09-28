@@ -11,7 +11,7 @@
 - 3-4 players
 - NOT too simple, NOT too complicated
 - BANNED THEMES / TOPICS: military, zombies, fantasy (dragons, orcs, etc.), sci-fi (spaceships, star wars), anime, comic books, any licensed property... this is all well-trod territory in games already, we don't need anymore
-
+- DO NOT use dice for 1:1 player movement (e.g. 1 = move 1 space, 2 = move 2 spaces... notice almost every game used cards or special dice!)
 
 ***
 ***
