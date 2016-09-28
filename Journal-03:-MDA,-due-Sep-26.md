@@ -119,3 +119,13 @@ Adrienne:
 M stands for mechanics which are the actions that the player can do and the constraints that limit the player from doing certain actions. D stands for dynamics which is how the gameplay will occur based on the actions the player is allowed to do. A stands for aesthetics which are the emotions that the player feels when playing the game. 
 Examples include how players can bluff in card games, how players can camp in shooter games, and also how players can take over the whole board (buy all properties) in monopoly.
 Playing a mobile game: M: Open the app on your phone. D - Playing the game and getting on the leaderboards if a high score is achieved. A: Joy when you see your name on the leaderboard or when you win the game.
+
+Harvey:
+M stands for Mechanics. It describes the different necessities the player needs in order to start the level, game, or a mission.
+D stands for Dynamics. It makes the gameplay questionable according to the playstyle and the mechanics the player has. So, the gameplay will be different and unique for each player.
+A stands for Aesthetics. This is the emotional response given by the player when he or she plays the game following the mechanics and with the dynamics of the game, an emotion from the player will emerge.
+Some examples of dynamics are rolling two die in a game and the game varies because of the probability of the die, expression in the game and using tension to make the game stressful, and fellowship, using teamwwork and combined knowledge to make the game fun.
+Going to the Supermarket: 
+Mehcanics: Getting the car and driving to the supermarket
+Dynamics: Getting different foods and drinks in the cart and buying them at the register
+Aesthetics: Going home happy feeling you have unlimited food or feeling terrible for using money and feeling poorer.
