@@ -1,3 +1,16 @@
+# WEEK 4
+
+### begin midterm project: make a track board game (a game where players move pieces around on a board) for ages 6-99
+- 3-4 players
+- NOT too simple, NOT too complicated
+
+### meet as a group to create your FIRST CRAPPY PROTOTYPE
+- join the class Slack to collaborate better with your group https://fall2016intro.slack.com/
+- but meet for 2-3 hours in REAL-LIFE to make your prototype
+- do NOT make it look nice, just make it functional and make it work!
+
+### reading + journal: Game Design Workshop ch. 3
+
 # WEEK 3
 
 ### meet as a group to finish your lab assignment... just do your best to match the theme
