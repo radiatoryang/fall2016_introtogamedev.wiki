@@ -1,5 +1,7 @@
 # WEEK 4
 
+## no class next Wednesday, Oct 5 (Robert has to give a talk at a conference at CMU)
+
 ## reading + journal: Game Design Workshop ch. 3 https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-04:-GDW-ch.-3,-due-Oct-3
 
 ## meet as a group to create your FIRST CRAPPY PROTOTYPE... we will playtest on Monday!
