@@ -10,7 +10,6 @@ add 100 word response below here
 
 Fannie Pan:
 Invitation to play occurs when a player voluntarily accept the rules and constraints of the game in order to play. An example would be pressing the start button in a digital game or even putting on the guitar gear in guitar hero. Ian Bogost means that games are persuasive when it models ideas about the world and when it invites players to interact with those systems and form judgements about them. It forms a new rhetoric where it can change the social views of a player even though they had a different POV in the beginning. 
-
 Formal elements Midterm prototype focuses on:
 Players: The game we are making focuses on 4 players playing against each other as a multilateral competition. It is their goal to come out on top where betrayal, luck, and skill may come into play. One player will also take on the role to be the banker and pass out coins during the game. 
 Objectives: Be the first to finish with the most coins. 
