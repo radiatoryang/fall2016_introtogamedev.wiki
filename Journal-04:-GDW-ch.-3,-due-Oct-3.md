@@ -18,3 +18,7 @@ Conflict: We focus on the conflict of obstacles such as mini-games. Mini-games c
 
 Quan:
 Invitation to play is the game’s initial attraction to the player(s) that makes the player(s) want to play the game. Bogost’s idea of “persuasive games” refers to the meld of the developer’s view of an idea in the world with the player’s view of the same idea. Because these ideas are usually not the same, an interest is sparked in the player’s mind. I think our midterm prototype focuses on the resources the player has. The players’ resources include their team of monsters and the dice that they will roll. The dice helps the players win the game by giving them more movement and their team of monsters allow the players to interact with other players, strategize, and attempt to force their way to victory by pushing back players that are ahead.
+
+Laila:
+
+Invitation to play refers to the way in which the game appeals to potential players and allows them to start playing the game. Ian Bogost’s idea of a persuasive game means that the players will start to reflect on a situation after playing a game that simulated that scenario. The game will present a conflict that is present in real life and then gives the players a chance to experience it and reflect on it. Our midterm focuses on resources. As the players move through the board they try to acquire action cards which are beneficial to them. They also try to acquire stars, which bring them closer to achieving the objective of the game.
