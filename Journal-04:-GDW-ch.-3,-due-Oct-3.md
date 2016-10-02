@@ -17,7 +17,7 @@ Resources: It focuses on resources through currency. Currency is what motivates 
 Conflict: We focus on the conflict of obstacles such as mini-games. Mini-games can make or break you because you can either win or lose coins. These conflicts also arise from your opponents throughout the mini-games because you are battling them to earn coins. 
 
 Quan:
-Invitation to play is the game’s initial attraction to the player(s) that makes the player(s) want to play the game. Bogost’s idea of “persuasive games” refers to the meld of the developer’s view of an idea in the world with the player’s view of the same idea. Because these ideas are usually not the same, an interest is sparked in the player’s mind. I think our midterm prototype focuses on the resources the player has. The players’ resources include their team of monsters and the dice that they will roll. The dice helps the players win the game by giving them more movement and their team of monsters allow the players to interact with other players, strategize, and attempt to force their way to victory by pushing back players that are ahead.
+Invitation to play is the game’s initial attraction to the player(s) that makes the player(s) want to play the game. Bogost’s idea of “persuasive games” refers to the meld of the developer’s view of an idea in the world with the player’s view of the same idea. Because these ideas are usually not the same, an interest is sparked in the player’s mind. I think our midterm prototype focuses on the formal element players because the game is set up so that it is a team competition. Each player has a role to fulfill and unless there is cooperative play, any team may win the game.
 
 Laila:
 
