@@ -9,6 +9,7 @@ add 100 word response below here
 ***
 
 Calvin Cheang
+
 “Invitation to play” is the way a game entices the player to begin interaction with it. This could be through the use of a start menu for a technical game or a visually appealing component such as the Guitar Hero controller. Ian Bogost’s idea of “persuasive games” meant that the game allows the player to perceive the environment in a certain way. A player interacts with the game’s environment in order to learn more about it since they and the developer don’t share the same knowledge. Our midterm prototype focuses on the players (unilateral competition which is one versus three), boundaries (the track along the board), and resources (the pieces of candy that the players collect or steal to suffice a goal). 
 
 Tiffany Lieu
