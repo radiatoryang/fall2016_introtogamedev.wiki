@@ -8,6 +8,9 @@
 add 100 word response below here
 ***
 
+Kimberly Chen:
+In the context of the text, "invitation to play" is referring to how the introduction of a game is made to the player. This is considered crucial, as a game's invitation should be designed to convince one to play. According to the writer, the "dimming of the lights," and the "drawing back of the curtains" in a theater is akin to this "invitation" one receives to a game. A game becomes "persuasive" once it serves as a potential commentary on real life events/ideas/conflicts. In this sense, a game's purpose may go beyond just entertainment.
+My midterm project's structure focuses on the rules of the game. Without the rules, one can simply do as they please to obtain the objectives and win. They instruct the player how the game is intended to be played. This is particularly vital to the game, as each card has a unique rule, dictating gameplay. 
 
 Orlando Diaz
 
