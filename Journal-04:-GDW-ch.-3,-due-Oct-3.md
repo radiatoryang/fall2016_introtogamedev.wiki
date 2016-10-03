@@ -8,6 +8,13 @@
 add 100 word response below here
 ***
 
+
+Orlando Diaz
+
+Invitation to play is when a game manages to convince the player to start playing the game by the rules established. This can occur by starting a game at the very first menu or even by simply starting the game itself. Bogost's idea of "persuasive games" are games that can challenge or change a person's way of thinking with the way the player plays a game. A personal example of this for me is when I played the amazing game, "Papers, Please" which was about the difficult decisions an immigrant inspector at a border goes through in his life in a dystopian country. Persuasive games can help games be considered  as an art form by the general public.
+
+Formal elements in my midterm project include the objective of 3 children collecting a specified amount of candy on Halloween night and be the first one to do so. Another player is the monster, whose objective is to chase the children and catch them to deplete their candy supply and, once they have no candy, eat them. The game rules require the players to take turns moving on the board and collect candy at houses, while being subjected to random event cards if they land on a "card space." The resources include the candy which doubles as health and the objective for the children, the different paths, which are only available to the monster, and a few cards which can be held onto to use later. There are an equal amount of good and bad cards (good and bad being relative to the kids' goals). The monster, so he does not end the game immediately, also has to get out of the woods first before being able to run around the neighborhood (aka the main area of the board).
+
 **Fannie Pan:**
 Invitation to play occurs when a player voluntarily accept the rules and constraints of the game in order to play. An example would be pressing the start button in a digital game or even putting on the guitar gear in guitar hero. Ian Bogost means that games are persuasive when it models ideas about the world and when it invites players to interact with those systems and form judgements about them. It forms a new rhetoric where it can change the social views of a player even though they had a different POV in the beginning. 
 Formal elements Midterm prototype focuses on:
