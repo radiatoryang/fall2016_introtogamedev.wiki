@@ -8,6 +8,15 @@
 add 100 word response below here
 ***
 
+Tiffany Lieu
+
+The text "invitation to play" is either an action or an element in the game that 'invites' the players to play the game. For example, when you are hanging out with your friends and you want to play a board game with them, you will physically invite them to play the game. Another example is that when you want to compete someone on tetris battle on facebook, you send an invite to your friends or to a stranger to play with you. "Invitation to play" occurs at the very beginning of the game. 
+
+Ian Bogost's idea of a persuasive game is that people make games simulating their view of the world. There are a lot of games that includes building your own city or world or how a game revolves around different kinds of worlds and these games are categorized as persuasive games.
+
+The formal elements in our midterm project include 4 players competing with each other ( multilateral competition) with the objective of owning the most coins at the end of the game. There are a lot of mini games that are involved which require people to do 1 vs. 3 or 2 vs.2 or free for all. 
+
+
 Kimberly Chen:
 In the context of the text, "invitation to play" is referring to how the introduction of a game is made to the player. This is considered crucial, as a game's invitation should be designed to convince one to play. According to the writer, the "dimming of the lights," and the "drawing back of the curtains" in a theater is akin to this "invitation" one receives to a game. A game becomes "persuasive" once it serves as a potential commentary on real life events/ideas/conflicts. In this sense, a game's purpose may go beyond just entertainment.
 My midterm project's structure focuses on the rules of the game. Without the rules, one can simply do as they please to obtain the objectives and win. They instruct the player how the game is intended to be played. This is particularly vital to the game, as each card has a unique rule, dictating gameplay. 
