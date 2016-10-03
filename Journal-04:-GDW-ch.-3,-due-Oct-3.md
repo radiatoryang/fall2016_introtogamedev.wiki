@@ -8,6 +8,9 @@
 add 100 word response below here
 ***
 
+Calvin Cheang
+“Invitation to play” is the way a game entices the player to begin interaction with it. This could be through the use of a start menu for a technical game or a visually appealing component such as the Guitar Hero controller. Ian Bogost’s idea of “persuasive games” meant that the game allows the player to perceive the environment in a certain way. A player interacts with the game’s environment in order to learn more about it since they and the developer don’t share the same knowledge. Our midterm prototype focuses on the players (unilateral competition which is one versus three), boundaries (the track along the board), and resources (the pieces of candy that the players collect or steal to suffice a goal). 
+
 Tiffany Lieu
 
 The text "invitation to play" is either an action or an element in the game that 'invites' the players to play the game. For example, when you are hanging out with your friends and you want to play a board game with them, you will physically invite them to play the game. Another example is that when you want to compete someone on tetris battle on facebook, you send an invite to your friends or to a stranger to play with you. "Invitation to play" occurs at the very beginning of the game. 
