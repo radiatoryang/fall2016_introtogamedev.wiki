@@ -85,4 +85,10 @@ According to Ian Bogost, “persuasive games” influence and make arguments abo
 
 The formal elements that our midterm prototype focuses on are the players, rules, and procedures. The 4 players compete against each other in a multilateral competition. There are many rules that restrict the players, including the many rules from the mini-games. The procedures limit the ways in which the players can obtain coins and win the game.
 
+Adrienne:
 
+"Invitation to play" is how the game presents itself to get players to play the game. Tracy Fullerton states that this can be in the form of an entry screen or a start button (press start to play on controller) for digital games. Guitar Hero has a more unique invitation to play where a plastic guitar is worn by the player so the player has "an excuse to act like a guitar player, not just play the game, but play the fantasy of the game". 
+
+Ian Bogost states that a persuasive game "models ideas about the world and how it works in the subjective opinion of the game's designer". Arguments will be made about how the world works because players have their own views of the world and are thrown in the same world but from another point of view.
+
+The formal elements that the midterm prototype focuses on are players, resources, and rules. Four players compete against each other in the game (multilateral competition). To win the game, a player needs the most amount of coins out of all the players so coins are a very valuable resource. There are many mini-games within the board game, each with their own specific set of rules.
