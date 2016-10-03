@@ -37,3 +37,11 @@ Dinesh:
 With the term “persuasive games,” Ian Bogost is referring to the ability of video games to create procedural models of the world as seen from the game designer’s perspective. The player, whose perspective might differ from the designer, is then allowed to interact with the game’s world, and form judgements based on the game.
 	
 In my opinion, our midterm prototype focuses on players and procedures. For one, the game is designed for two teams of two to play against each other, and that is critical to its success.  In terms of procedure, the flow of the game is critical to its success; the teams need to take turns in order to keep things working. Breaking procedure would unbalance the game, and make it too easy for one team to win.
+
+Saif:
+
+Invitation to play is an event where other players or the game itself offers a new player a set of rules. If this set of rules seems appealing enough, the player can accept these rules and start playing. Even the slightest things offered in a game have an effect on whether a player will accept these conditions.
+
+Bogost's idea of persuasive games refers to the different ways in which a developer and a player may think of a game. Since the games that the players play are in completely new worlds, they can make various judgments about the game. This opinion can change over time, even if it was initially negative.
+
+I would say our midterm project focuses mainly on the resources that you can accumulate in the game. The win condition for one group in the game involves collecting a certain amount of resources, while the other player needs to diminish those resources. Having control of these resources can enable either side to win. There are several ways to gain these resources, but doesn't change the fact that this is the most important item in the game.
