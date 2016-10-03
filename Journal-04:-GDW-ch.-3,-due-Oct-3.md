@@ -45,3 +45,7 @@ Invitation to play is an event where other players or the game itself offers a n
 Bogost's idea of persuasive games refers to the different ways in which a developer and a player may think of a game. Since the games that the players play are in completely new worlds, they can make various judgments about the game. This opinion can change over time, even if it was initially negative.
 
 I would say our midterm project focuses mainly on the resources that you can accumulate in the game. The win condition for one group in the game involves collecting a certain amount of resources, while the other player needs to diminish those resources. Having control of these resources can enable either side to win. There are several ways to gain these resources, but doesn't change the fact that this is the most important item in the game.
+
+David:
+
+Invitation to play refers to the action a player must accept in order for the game to begin.  There must exist common interest between the players in order for the players to want to play the game.  For digital games, it would be clicking that start button and for board games, it would be saying "yes" to playing the game.  The certain attraction that drives the players to want to play the game.  Also the gameplay experience must be pleasant, bringing the players back to play the game.  
