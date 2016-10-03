@@ -49,3 +49,10 @@ I would say our midterm project focuses mainly on the resources that you can acc
 David:
 
 Invitation to play refers to the action a player must accept in order for the game to begin.  There must exist common interest between the players in order for the players to want to play the game.  For digital games, it would be clicking that start button and for board games, it would be saying "yes" to playing the game.  The certain attraction that drives the players to want to play the game.  Also the gameplay experience must be pleasant, bringing the players back to play the game.  
+
+Kevin:
+The “Invitation to Play” is a game’s attraction that draws players to play it. This is anything of the game that says to players, “hey, play me, fellas”. Examples are the game titles, the aesthetic game art, or the game description/summary. It’s part of the advertisement. Fullerton states that another role of the game designer is “crafting this invitation to play, making it visceral and compelling to the target audience”. How attractive the game is come from the words and imagery that conveys a kind of Fun selective to an audience.
+
+Ian Bogost states that persuasion in games is to “to make arguments about the way the world works”. Worlds have certain rules established, whether they are laws of physics or the politics of fantasy races. Bogost uses his games “Airport Insecurity” and “Cruel 2 B Kind” as examples. Airport Insecurity makes claims how government regulates person transportation of items that the player might think are transportable in spite of terrorism protection. Persuasive games “model ideas about the world and how it works in the subjective opinion of the game’s designer,” because the designer is responsible for making their own world for the player to interact with.
+
+My midterm project prototype focuses on Conflict. The objective is simple that players compete to a trip, acquiring stuff, but the road to completing this objective has obstacles from other players. This is from card effects that can hinder opponents in some way.
