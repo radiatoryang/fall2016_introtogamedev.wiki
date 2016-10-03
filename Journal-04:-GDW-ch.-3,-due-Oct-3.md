@@ -29,3 +29,11 @@ Invitation to play is the game’s initial attraction to the player(s) that make
 Laila:
 
 Invitation to play refers to the way in which the game appeals to potential players and allows them to start playing the game. Ian Bogost’s idea of a persuasive game means that the players will start to reflect on a situation after playing a game that simulated that scenario. The game will present a conflict that is present in real life and then gives the players a chance to experience it and reflect on it. Our midterm focuses on resources. As the players move through the board they try to acquire action cards which are beneficial to them. They also try to acquire stars, which bring them closer to achieving the objective of the game.
+
+Dinesh:
+
+“Invitation to play” refers to a game’s ability to create an interesting, appealing environment that entices players to start playing. An example of this given by Tracy Fullerton is the controller in Guitar Hero. She says that when you put it on, you’re given an excuse to act like an actual guitar player.
+	
+With the term “persuasive games,” Ian Bogost is referring to the ability of video games to create procedural models of the world as seen from the game designer’s perspective. The player, whose perspective might differ from the designer, is then allowed to interact with the game’s world, and form judgements based on the game.
+	
+In my opinion, our midterm prototype focuses on players and procedures. For one, the game is designed for two teams of two to play against each other, and that is critical to its success.  In terms of procedure, the flow of the game is critical to its success; the teams need to take turns in order to keep things working. Breaking procedure would unbalance the game, and make it too easy for one team to win.
