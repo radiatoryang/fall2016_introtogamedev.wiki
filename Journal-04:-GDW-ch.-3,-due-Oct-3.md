@@ -76,3 +76,13 @@ My midterm project prototype focuses on Conflict. The objective is simple that p
 Jonatan
 
 Invitation to play signifies how the game is presented towards the players, which attract or pull the players in. Whether it be the use of graphics, or the mechanics of starting or beginning a game. This invitation also extends outwards not only on the game design itself, but the mechanics of requiring more than one player, card games for example incentives this invitation towards other player to join. Ian's Persuasive games are those which challenge different world views, which presents the player's a new perceptive of the world and how it may affect them. Thus the game designer trying to persuade or rather inform the players about certain world perspectives. Our Midterm project consists of a chase and outwitting element where players must race to the end by outwitting the others, it's very procedural yet holds a lot of suspense, as actions can be played between each player's moves.
+
+Matthew:
+
+“Invitation to play” is what entices the player to play the game. One example given by the text is the plastic guitar from Guitar Hero, which becomes an excuse for the player “to act like a guitar player, not just play the game, but the fantasy of the game.” Another example is simply being invited to play by a friend.
+
+According to Ian Bogost, “persuasive games” influence and make arguments about the way we view how the world works. These games are modeled by the subjective opinion of the game’s designer.
+
+The formal elements that our midterm prototype focuses on are the players, rules, and procedures. The 4 players compete against each other in a multilateral competition. There are many rules that restrict the players, including the many rules from the mini-games. The procedures limit the ways in which the players can obtain coins and win the game.
+
+
