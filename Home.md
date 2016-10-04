@@ -3,9 +3,9 @@
 ### due to really really bad timing, there's no class on Oct 5th, 10th, or 12th
 - see you on October 17
 
-### JOURNAL: read Rooie Rules + cheat at a non-digital game, write about it
+### JOURNAL: read Rooie Rules + cheat at a non-digital game, write about it https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-05:-Rooie-Rules---cheating-experiment
 - up to you, whether to cheat a little or cheat a lot / whether to confess at the end
-- if you really can't bring yourself to cheat, it's ok, you're a good person
+- "try to cheat" for real, what does cheating require of us?... but if you really can't bring yourself to cheat at all, then it's ok, you're a good person
 
 ### design another iteration of your game to test... due date is now pushed to October 24th
 
