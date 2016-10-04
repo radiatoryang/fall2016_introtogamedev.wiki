@@ -1,3 +1,21 @@
+# WEEK 5 + 6
+
+### due to really really bad timing, there's no class on Oct 5th, 10th, or 12th
+- see you on October 17
+
+### JOURNAL: read Rooie Rules + cheat at a non-digital game, write about it
+- up to you, whether to cheat a little or cheat a lot / whether to confess at the end
+- if you really can't bring yourself to cheat, it's ok, you're a good person
+
+### design another iteration of your game to test... due date is now pushed to October 24th
+
+### during october 10-14, run a playtest with people OUTSIDE of this class
+- document the playtest with photos or video, post them in the Slack
+- if you want an easy playtest, go to playtest Thursdays 5-7 pm on MAGNET, lots of people there to test your game AND free pizza
+
+***
+***
+
 # WEEK 4
 
 ## no class next Wednesday, Oct 5 (Robert has to give a talk at a conference at CMU)
