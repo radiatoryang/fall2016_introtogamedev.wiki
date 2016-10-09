@@ -16,9 +16,8 @@ Fannie Pan
 2. The girls were trapped in the end when the King called "Rooie Rules. And there's holding." In the game of Four Squares, one cannot "hold" the ball. They are only allowed to tap it. "No holding", as the article states, is the cornerstone of the game. It is contradictory because the logic of the game involves no holding. However, with the new rule, it was invoked. 
 3. I believe the cheaters is anyone that plays against the "Rooie Rules" call. They always make exceptions for players depending on who is playing. I believe that to play a game fair and square, no exceptions should be made. 
 
-
-
-
+Quan:
+The game I cheated in was “Forbidden Desert.” The objective of that game was to find different artifacts hidden under sand in order to power a flying machine to leave the desert. The game was set up so that a large number of cards were set facedown and some had hints to where the artifacts were. I cheated by glimpsing at some of the cards holding hints prior to the start of the game. It was a team effort game so I tried my best to persuade my teammates to flip certain cards without revealing that I knew the contents of the card. In the end, I didn’t need to tell anyone I cheated because it became obvious that I had cheated. In “Rooie Rules,” the girls were trapped in the end because they were forced to contradict the rules of the game in order to keep the boys out of the game. They added the rule “holding” to the game but the core of the “Rooie Rules” was to not allow holding. I think all the players in the game of Rooie Rules were cheaters. The boys cheated by not obeying the rules set by the king and the girls, in order to maintain fairness and balance in the game, bent the rules so that boys could not play and the 4 same girls would play forever in the square.
 
 
 
