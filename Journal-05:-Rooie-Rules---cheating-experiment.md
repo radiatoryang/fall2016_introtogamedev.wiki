@@ -19,5 +19,12 @@ Fannie Pan
 Quan:
 The game I cheated in was “Forbidden Desert.” The objective of that game was to find different artifacts hidden under sand in order to power a flying machine to leave the desert. The game was set up so that a large number of cards were set facedown and some had hints to where the artifacts were. I cheated by glimpsing at some of the cards holding hints prior to the start of the game. It was a team effort game so I tried my best to persuade my teammates to flip certain cards without revealing that I knew the contents of the card. In the end, I didn’t need to tell anyone I cheated because it became obvious that I had cheated. In “Rooie Rules,” the girls were trapped in the end because they were forced to contradict the rules of the game in order to keep the boys out of the game. They added the rule “holding” to the game but the core of the “Rooie Rules” was to not allow holding. I think all the players in the game of Rooie Rules were cheaters. The boys cheated by not obeying the rules set by the king and the girls, in order to maintain fairness and balance in the game, bent the rules so that boys could not play and the 4 same girls would play forever in the square.
 
+Dinesh:
+
+I cheated when playing Settlers of Catan. While we were playing, I snuck extra resource cards from the stack when my friends weren’t looking. I didn’t take too much, but over the course of the game, two or three extra resources can help you in the long run. I didn’t tell them, since I lost anyway, and that would only humiliate me more…
+	
+The girls are trapped because calling Rooie Rules completely contradicts the normal rules and gameplay of Foursquare. The game is now stuck in a paradox, where its rules are contradicting themselves and just causing confusion. Now, the game is more about interpreting the rules then about gameplay.
+	
+I think there are no cheaters in Rooie Rules… the rules were followed, its just that the call created a paradox in the rules themselves. There was never a rule that said that your call couldn’t contradict the original rules. I think that’s a flaw in the design of the game, and the explanation of the rules.
 
 
