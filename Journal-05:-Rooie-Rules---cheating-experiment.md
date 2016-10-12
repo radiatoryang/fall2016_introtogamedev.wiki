@@ -56,7 +56,7 @@ In Rooie Rules, the girls were trapped since they allowed for "holds" even thoug
 
 Matthew:
 
-The game I cheated at was Taboo. When counting the cards to see how many words my teammate guessed correctly, I would sometimes add an extra point or two. I did feel a scum for cheating, but that wasn’t enough for me to confess. I knew if I had told my friends that I cheated, they would do the same in future games and the game would eventually be no fun for anyone. 
+The game I cheated at was Taboo. When counting the cards to see how many words my teammate guessed correctly, I would sometimes add an extra point or two. I did feel like a scum for cheating, but that wasn’t enough for me to confess. I knew if I had told my friends that I cheated, they would do the same in future games and the game would eventually be no fun for anyone. 
 
 The girls are trapped at the end because they added the rule of strictly “no holding”, but then try to explain what constitutes as “holding” and “not holding”. In the end, it is still about how the players interpret the rules. 
 
