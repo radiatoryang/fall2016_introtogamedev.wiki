@@ -53,3 +53,11 @@ Orlando:
 
 I cheated at Cards Against Humanity when playing with my friends. The goal of the game is to make politically incorrect jokes with white cards to fill in the blank(s) in black cards' sentences. The way I cheated was that after a round when you draw another white card to fill your hand again, I peeked at what the cards said before I put them in my hand and, I went for some of the cards that had objectively funnier subjects written on them. This would then give me a better hand to work with to reach 10 wins more easily. I got caught on my 4th attempt and we simply laughed it off because it wasn't a serious game.
 In Rooie Rules, the girls were trapped since they allowed for "holds" even though Rooie Rules explicitly says that "holds" aren't allowed, thus creating a contradiction. However, Rooie Rules' cheaters are mostly the experienced players breaking or exploiting the rules meant to make the game less rough. They could then feign ignorance or innocence by saying they weren't breaking the rules on purpose. Thus making it difficult for the rules to be enforced.
+
+Matthew:
+
+The game I cheated at was Taboo. When counting the cards to see how many words my teammate guessed correctly, I would sometimes add an extra point or two. I did feel a scum for cheating, but that wasn’t enough for me to confess. I knew if I had told my friends that I cheated, they would do the same in future games and the game would eventually be no fun for anyone. 
+
+The girls are trapped at the end because they added the rule of strictly “no holding”, but then try to explain what constitutes as “holding” and “not holding”. In the end, it is still about how the players interpret the rules. 
+
+I don’t think there are any cheaters in Rooie Rules. These rules revolve around being “nice” and giving players the benefit of the doubt. However, if a player is intentionally playing rough, this should allow the other players to do the same so that the game is still “fair”.
