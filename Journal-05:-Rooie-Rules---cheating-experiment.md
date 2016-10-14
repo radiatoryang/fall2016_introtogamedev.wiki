@@ -61,3 +61,9 @@ The game I cheated at was Taboo. When counting the cards to see how many words m
 The girls are trapped at the end because they added the rule of strictly “no holding”, but then try to explain what constitutes as “holding” and “not holding”. In the end, it is still about how the players interpret the rules. 
 
 I don’t think there are any cheaters in Rooie Rules. These rules revolve around being “nice” and giving players the benefit of the doubt. However, if a player is intentionally playing rough, this should allow the other players to do the same so that the game is still “fair”.
+
+
+Harvey:
+I cheated in Volleyball, but I felt really bad because I never cheat in sports. When the ball hits on the line (boundaries) it is still win. Because there were imaginary boundary lines, I called out when the ball was clearly in. They believed me. I did this three times, but no one seemed to challenge me. In the end, my team won the game, but even though I cheated three times, we dominated the other team, so it didn't matter if I cheated or not. It did not feel good cheating, but either way, we won.
+The girls being trapped can be debatable because the king can say there are holds in play, but in Rooie Rules, it says no holds. This has been a problem for a long time and did not let boys play for the most part.
+There are a lot of cheaters in the game especially the king. The king can call out anything, and it is fair play. People have to play "nice", but they can say they played rough "by accident", which is a lie, and which is also cheating. The king can say anything, which basically means the king will remain king for a long period of time. Also, if the King dislikes someone on the blacktop, the king can call out something he did not do and take him out of the game because the King controls the game.
