@@ -11,6 +11,12 @@
 ***
 add responses below here
 ***
+
+Kimberly Chen:
+1. I cheated at Chinese Poker by ensuring that I would be dealt a 2 of spades. (I found the card and put it aside, shuffled the deck, and left it on the top of the deck before I dealt.)  I actually still lost, because the rest of my cards weren't very good. I confessed after the game was over, because I wanted my opponent to be happy to know he's won despite me cheating. 
+2. They were "trapped," because they had tried to mend their conflict with the boys calling them out by allowing "holds." This went against the base rules of the game, and in practice, makes little sense.
+3. Though there were no "real" cheaters, the flow of the game was disrupted by the boys' approach to Rooie Rules. They were unforgiving when it came to the ambiguity of Rooie Rules, and though abiding by rules is apart of the game, maintaining the culture of ambiguity allowed the game to be more fun and accessible to most. 
+
 Fannie Pan
 1. The game I cheated at was Goldfish. I was able to cheat because nobody was able hiding their cards properly. In goldfish, you had to ask someone for a card to match up pairs in your hand. Because I cheated, I knew who had what cards in their hand. I would quickly glance at the person next to me and see what cards they had and asked for it in the next round. I did confess to it in the end because I wanted to let the players know that they should hold their cards better in case other people cheat. Plus, I played with my little cousins and I wanted them to play fairly. 
 2. The girls were trapped in the end when the King called "Rooie Rules. And there's holding." In the game of Four Squares, one cannot "hold" the ball. They are only allowed to tap it. "No holding", as the article states, is the cornerstone of the game. It is contradictory because the logic of the game involves no holding. However, with the new rule, it was invoked. 
