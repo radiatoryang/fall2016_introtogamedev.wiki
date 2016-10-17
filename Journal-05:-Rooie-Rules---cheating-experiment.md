@@ -11,7 +11,10 @@
 ***
 add responses below here
 ***
+Tiffany Lieu:
 
+1. I cheated at a board game called Small World. Since the person who I was playing with trust me so everytime when I take the coins from the box, I took an extra "2" coins. At the end of the game, I won and it did not make sense because clearly in each round I did not win that many coins for them to add up into my total coin amount. So I told the person who I was playing with that I cheated for a homework. 
+2. The girls are trapped in the end by contradicting themselves. Even though in the Rooie Rules, "no holding" is already listed in the rule, the girl still said "Rooie rules and no holding." She was contradicting herself. I believe the person who wants what they want is the cheater. For example, the girls didn't want the guys to be in the game so they kept on coming up rules and not calling on the girls who are in the game so no guys can come into the game. 
 Kimberly Chen:
 1. I cheated at Chinese Poker by ensuring that I would be dealt a 2 of spades. (I found the card and put it aside, shuffled the deck, and left it on the top of the deck before I dealt.)  I actually still lost, because the rest of my cards weren't very good. I confessed after the game was over, because I wanted my opponent to be happy to know he's won despite me cheating. 
 2. They were "trapped," because they had tried to mend their conflict with the boys calling them out by allowing "holds." This went against the base rules of the game, and in practice, makes little sense.
