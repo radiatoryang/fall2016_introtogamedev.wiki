@@ -1,10 +1,10 @@
 # WEEK 7 HOMEWORK, due Monday 10/24
-- begin bringing your laptop to class from now on
-- on your laptop, have Unity 5.4 or later installed and activated (free version is OK)
+- BRING YOUR LAPTOP ON MONDAY! begin bringing your laptop to class from now on
+- on your laptop, have Unity 5.4 or later ALREADY downloaded and installed and activated (free version is OK)
 - turn-in your midterm deliverable on Monday
 
 ## MIDTERM DELIVERABLE, due Monday 10/24
-- we will not have time to playtest on Monday
+- unfortunately we will not have time to playtest on Monday, you'll just turn this in at the beginning of class
 
 ### finalized board (hand-drawn or printed) and all needed game materials
 
