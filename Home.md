@@ -5,8 +5,11 @@
 
 ## MIDTERM DELIVERABLE, due Monday 10/24
 - we will not have time to playtest on Monday
+
 ### finalized board (hand-drawn or printed) and all needed game materials
+
 ### finalized printed ruleset with:
+
 1. game title
 2. names of game designers
 3. number of players, recommended ages
