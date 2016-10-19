@@ -1,3 +1,25 @@
+# WEEK 7 HOMEWORK, due Monday 10/24
+- begin bringing your laptop to class from now on
+- on your laptop, have Unity 5.4 or later installed and activated (free version is OK)
+- turn-in your midterm deliverable on Monday
+
+## MIDTERM DELIVERABLE, due Monday 10/24
+- we will not have time to playtest on Monday
+### finalized board (hand-drawn or printed) and all needed game materials
+### finalized printed ruleset with:
+1. game title
+2. names of game designers
+3. number of players, recommended ages
+4. materials
+5. general goal of the game
+6. setup
+7. how to play / how to take a turn
+8. special cases or events
+9. how to end the game
+10. analyze in terms of Huizinga's types; what would a normal player do, what would a cheater do, what would a spoil-sport do?
+11. analyze in terms of Bartle's types; what would an Achiever do? an Explorer? a Socializer? a Killer?
+12. development story (100+ words); what was the initial game design? how did that change over time? what was the feedback you got on each iteration?
+
 # WEEK 5 + 6
 
 ### due to really really bad timing, there's no class on Oct 5th, 10th, or 12th
