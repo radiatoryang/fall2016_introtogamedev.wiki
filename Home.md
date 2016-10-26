@@ -1,3 +1,8 @@
+# WEEK 8 HOMEWORK, due Monday 10/31
+- complete the code worksheet ("Classes", "if statements")
+- complete the Text Adventure lab (including the last step: change the default colors, add a custom font from dafont.com, add 2 more rooms and 1 more gate... do not make the game really big, it should take like 3-5 minutes to complete)
+- play Rat Chaos http://debacle.us/ratchaos/, complete the journal
+
 # WEEK 7 HOMEWORK, due Monday 10/24
 - BRING YOUR LAPTOP ON MONDAY! begin bringing your laptop to class from now on
 - on your laptop, have Unity 5.4 or later ALREADY downloaded and installed and activated (free version is OK)
