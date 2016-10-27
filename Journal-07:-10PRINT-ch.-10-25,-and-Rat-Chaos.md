@@ -12,6 +12,7 @@ add 100-ish word responses below here:
 ***
 
 Harvey Choi
+
 The 10 in the 10PRINT code is the most conventional starting line number in BASIC. Instead of numbering the lines in increments of 1, it is easier and much more useful to number lines in increments of 10 because the programmer can always add lines if he chooses to and more easily if a problem occurs in the program development. Now, we do not use line numbers, but we use them to simply look for the line number and edit the code if there is a problem with the code. Line numbers is used as a label in the modern days for program development.
 RND stands for random, and the program gives the user a random number after it randomizes through the random-number generator. The 1 is saying that the random value that it will give the user is between 0 and 1. Usually, the 1 is there when the programmers want the users to get a number at random. But, any number can be put in the parentheses.
 Esoteric Programming Language is a "weird language" that programmers use because they do not want to focus the values of clarity. This language is used to write their own code with their own aesthetic properties and a two-dimensional space.
