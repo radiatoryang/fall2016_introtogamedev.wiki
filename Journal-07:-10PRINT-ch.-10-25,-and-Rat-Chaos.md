@@ -23,3 +23,14 @@ Fannie: The function of the line "10" is to number lines of and in the case of t
 RND is a function that takes a numeric argument (random number) and returns a number. In this case, since 1 is passed into the parameters, the number that can be returned ranges from 0-1.  RND(1) is there because it is invoked immediately after startup.
 Esoteric languages or "weird languages" test and comment on the programming languages. They exist because it is designed to test boundaries in different programming language designs as a proof of concept. 
 While playing Rat Chaos, I noticed how similar the structure was to the text game that we made during class. There would be a lot of conditional actions if this happens, then this will happen, or if this doesn't happen, you cannot do this. A lot of these actions are based on your own choices. I found that these choices were really intensive and a lot of planning. 
+
+Kevin Zeng
+
+> The 10 defines the line number of the code, “the most conventional starting line number in BASIC”, useful for appending code before and after, rewriting lines, and when there was “limited screen editing [while] programming”.
+> We no longer use line numbers for code, because of object-oriented programming standards have more requirements so that programmers won’t use GOTO functions. Anchors are more useful than line numbers, because it’s dynamic in comparison to static line numbers.
+
+> The “1” allows the function RND to randomly return a floating point value from 0 to 1 (excluding the value of 1). This decimal from 0 to 0.999 allows the previous floating point, 205.5, to range from 205.5 to 206.4999. This means half the time this value is truncated to an integer, either a character of ascii value 205 or 206. This causes the PRINT function to print forward and backward slashes: ‘\’ and ‘/’. The whole idea is it creates a neat random maze.
+
+> Esoteric languages involve “the invention of entirely new languages with their own aesthetic properties.” It’s a form of art in the programming language, much like the form of letters in the alphabet of many languages. This art has to be readable to convey a meaning beyond words. “The point of such a program, and such a programming language, is to confuse and muse” as a source of entertainment for porters, who have to read the code.
+
+> The code for Rat Chaos is probably organized into functions linking to more functions, given the screenshots of the Twine engine, as an engine is organized for procedural content creation. Anchors, the html tag <a>, behave like the GOTO function in BASIC. But, for all we know, the code could be a mess, but let’s look at the Javascript file on the website. It has a lot of functions about create HTML nodes. Very organized.
