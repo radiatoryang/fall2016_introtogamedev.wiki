@@ -1,7 +1,8 @@
 # WEEK 8 HOMEWORK, due Monday 10/31
 - complete both sides of the code worksheet ("Classes", "if statements"), it's OK if you get wrong answers, you will get full credit as long as you completed it
-- complete the Text Adventure lab (including the last step: PERSONALIZE IT AND MAKE IT YOUR OWN! rewrite all the text, change the default colors, add a custom font from dafont.com, add 2 more rooms and 1 more gate... keep the game small and simple, it should take like 2-4 minutes to complete)
+- complete the Text Adventure lab (including the last step: PERSONALIZE IT AND MAKE IT YOUR OWN! rewrite all the text, change the default colors, add a custom font from dafont.com, add 2 more rooms and 1 more gate... keep the game small and simple, it should take like 2-4 minutes to complete)... BE READY FOR TO SHOW / PLAYTEST IT IN-CLASS NEXT WEEK
 - complete JOURNAL 07: https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-07:-10PRINT-ch.-10-25,-and-Rat-Chaos
+
 
 ***
 ***
