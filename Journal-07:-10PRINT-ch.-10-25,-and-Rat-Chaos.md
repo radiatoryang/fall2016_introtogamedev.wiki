@@ -47,3 +47,12 @@ Kevin Zeng
 Laila
 
 The 10 in the 10PRINT code is there as a conventional starting line number. It made it easy to add, remove, and reference lines. We don’t use this today because line numbering doesn’t have an effect on how we write our code. The function RND returns a random number between 0 and the number passed into the function. So RND(1) returns a number between 0 and 1.  This is used because we want the value passed into CHR$ to randomly fluctuate between 205 and 206. Esoteric programming is a “weird language” that focuses on the aesthetic aspect of writing code. It’s an unconventional way of approaching code writing and it aims to “test the limits of programming language design.” The code for Rat Chaos looks like it was written with a lot of conditional statements. While playing, I realized there are many possible endings. Sometimes different actions will lead to the same ending. Maybe the programmer also had multiple functions so that the program can branch into different functions based on certain conditions.
+
+David
+- Numbering lines in increments of 10 allows for additional lines to be inserted more easily if the need arises during the development.  So when there is a problem, it will be much easier to get to that line where the problem occurred and fix the problem.
+
+- RND function creates a random number.  RND(1) will create a random number between 0 - 1.  And this random function allows other programs to be tested by a programmer.  
+
+- Weird languages or "esoteric languages" test the limits of programming language design and comment on programming languages themselves.  The test the "boundaries of the program.
+
+- Rat Chaos probably looks similar to what we did for the Text Adventure assignment.  It probably has many conditional statements and different outcomes according to them that will depend on the input of the player or the user.  But the difference is that the different outcomes depend on the "links" that players click on.  "/#a.4.5" will be added onto the link instead of having an if statement like if (currentRoom == "Bedroom") {}.
