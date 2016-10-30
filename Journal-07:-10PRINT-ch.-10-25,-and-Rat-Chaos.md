@@ -11,6 +11,15 @@
 add 100-ish word responses below here:
 ***
 
+Quan:
+The function of the "10" in the 10PRINT code was to make it easier for the programmer to jump to a specific line in the code for consistent looping. It is also considered the most "conventional starting line number in BASIC," as well as allow for easy manipulation and addition of new lines of code. We no longer use similar practices today because there are easier ways to construct a jump functionality. 
+
+The "1" in the "RND(1)" of the 10PRINT code functions as the upper limit of the random function RND. Since RND computes a random number between 0 and the value passed into the function, RND(1) would generate a number between 0 and 1. The reason why this line of code is there is so that the value 205.5 can fluctuate between 205 and 206. The computed value inside the CHR$ function is rounded before use. If the number rounds towards 205, a "\" is printed, and if the number rounds towards 206, a "/" is printed, thus creating the maze.
+
+An "esoteric programming language" is a programming language that focuses less on the clarity and efficiency. Rather than those 2 traits, these languages are created based on the values that the creators value more - for instance: aesthetics. They are also used to "test programming language design and comment on programming languages themselves."
+
+I imagine that the code for Rat Chaos looks chaotic. Since there are quite a lot of different endings and choices a player can make during their gameplay I imagine that there is either a single large function that manages the entire game with a great number of conditionals, or a large number of functions that branch and connect each other.
+
 Harvey Choi
 
 The 10 in the 10PRINT code is the most conventional starting line number in BASIC. Instead of numbering the lines in increments of 1, it is easier and much more useful to number lines in increments of 10 because the programmer can always add lines if he chooses to and more easily if a problem occurs in the program development. Now, we do not use line numbers, but we use them to simply look for the line number and edit the code if there is a problem with the code. Line numbers is used as a label in the modern days for program development.
