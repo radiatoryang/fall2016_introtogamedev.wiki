@@ -61,3 +61,13 @@ David
 - Weird languages or "esoteric languages" test the limits of programming language design and comment on programming languages themselves.  The test the "boundaries of the program.
 
 - Rat Chaos probably looks similar to what we did for the Text Adventure assignment.  It probably has many conditional statements and different outcomes according to them that will depend on the input of the player or the user.  But the difference is that the different outcomes depend on the "links" that players click on.  "/#a.4.5" will be added onto the link instead of having an if statement like if (currentRoom == "Bedroom") {}.
+
+Saif:
+
+The 10 in the 10PRINT code served as the conventional starting line number in BASIC. Most programs usually started with a line number 10 and increased in increments of 10. As a result, this allowed any additional lines to be inserted more easily during the program development. Specifically, they didn't need to renumber the lines and their references were not changed. We don't use this today because the way we number our lines have no impact on the editing of our code.
+
+The 1 in RND(1) serves the upper bound for the RND function. Since the parameter is 1, the RND function returns a random number between 0 and 1. Consequently, this allows the 205.5 in the CHR parameter to change between 205.5 and 206.5. Since the value gets truncated in the CHR function, we either get a 205 or 206 as our parameter. This corresponds to '/' or '\' in ASCII values which generates a random maze.
+
+An esoteric programming language is a new language created by programmers that disregard the values of clarity or efficiency for their own aesthetic properties. These types of programming languages are the emodiment of the person who created it and serve to resemble abstract and interesting ideas. One of the examples that I liked was the minimalistic approach to programming and trying to represent an entire language using only 7 characters. 
+
+I feel like the code in Rat Chaos is probably really long. It seems like it has so many ending and choices for specific events. I am pretty sure they have many nested conditional statements inside some sort of large update function.
