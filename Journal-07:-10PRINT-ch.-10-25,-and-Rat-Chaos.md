@@ -15,6 +15,7 @@ Kimberly:
 The "10" in "10PRINT" refers to line number 10, "the most conventional starting line number in BASIC." Writing code while skipping increments of 10 allowed programmers to easily insert code between lines, and also eased the hassle of constantly tweaking line numbers in code. This is no longer common practice because line number no longer serves as a core functionality of code. (Many text editors even allow the option to hide line numbers.)
 "RND(1)" returns a random number from 0-1, meaning that it will return either 0 or 1. This is used to either round 205.5 up or down to 205 or 206, randomly printing \'s and /'s.
 "Esoteric programming languages" are unconventional approaches to programming that are more expressive and experimental rather than efficient. They exist for the same reasons poems or paintings exist--because people find value in expression.
+I imagine the code for Rat Chaos to be full of "if" statements, simply due to the sheer amount of choices/paths the player has.
 
 Quan:
 The function of the "10" in the 10PRINT code was to make it easier for the programmer to jump to a specific line in the code for consistent looping. It is also considered the most "conventional starting line number in BASIC," as well as allow for easy manipulation and addition of new lines of code. We no longer use similar practices today because there are easier ways to construct a jump functionality. 
