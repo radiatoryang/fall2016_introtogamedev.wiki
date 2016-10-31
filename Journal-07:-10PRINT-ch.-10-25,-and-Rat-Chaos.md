@@ -77,3 +77,14 @@ I feel like the code in Rat Chaos is probably really long. It seems like it has 
 
 Calvin: 
 The “10” in the 10PRINT code is there because it is the most conventional strating line in BASIC. It allows for an easier way to manipulate code and it also structured the code to make it easier to read. Nowadays, line numbers are unnecessary for coding as they are just visual references now. The “1” in RND(1) is the parameter for the upper bound of the random function. It would generate a random number between 0 and the passed in parameter. An esoteric programming language is a “weird” language that doesn’t focus on clarity but rather aesthetics. I believe that the code for Rat Chaos would look similar to our text adventure homework. There would be a lot of conditions that would have to be met in order to proceed to the next scenes. 
+
+Dinesh
+
+The “10” in 10PRINT represents the line number of the program. In BASIC, 10 was often used as the starting line number. Line numbers were also incremented in 10’s, since that made it easier to add/remove lines later if the programmer needed to. Today, line numbers aren’t used as a fundamental “construct” of programming languages. So, there’s no reason for us to number in increments of 10; rather, we can number the lines normally so code is much easier to understand.
+
+The 1 in “RND(1)” is a parameter for the RND function that tells it to return a random number in the range of values from 0 to 1. Always passing 1 as a parameter allows the RND function to return the same random number in each instance.
+
+Esoteric programming languages are “entirely new languages” with their own “aesthetic properties.” These programming languages are created less for productivity and efficiency, and more for their unique aesthetics.
+
+I see the code for Rat Chaos looking a lot like the code for my text adventure game (although obviously a fair deal more complicated). The general layout and concepts remain the same between the games. The state that you’re in always changes based on option presented to you. So, the programmer just has to write code that represents each of these states, and compensates for movement between the states. 
+
