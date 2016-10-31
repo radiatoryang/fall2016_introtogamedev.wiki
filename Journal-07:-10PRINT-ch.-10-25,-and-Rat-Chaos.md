@@ -98,3 +98,13 @@ Adrienne:
 
 Lines of code were numbered in increments of 10 so that programmers could easily write more code without renumbering them. The "10" in 10PRINT code is there because 10 is "the most conventional starting line number in BASIC". We don't use it anymore because programming languages these days do not require them to be typed out. RND randomly returns a number between 0 and the number that is passed in the parameter. The "1" in RND(1) allows a random number between 0 and 1 (excluding 1) to be returned. Esoteric languages (or "weird" languages) focus on aesthetics and exist to "test
 the limits of programming language design and comment on programming languages themselves". The code for Rat Chaos has many conditional statements since there are so many rooms and choices for the player to make.
+
+Matthew:
+
+The “10” in the 10PRINT code is the “most conventional starting line number in BASIC”. Incrementing the number lines by 10 leaves room for additional lines to be inserted if needed without having to fix the numbering of succeeding lines and the references to them. We do not use similar practices because today’s languages can simply allow a label to be attached to the target line instead of a line number.
+
+The “1” in RND(1) returns a number between 0 and 1. This is used to round 205.5 down or up to 205 or 206, which are the two characters that make up the maze. 
+
+Esoteric programming languages focus heavily on aesthetics rather than clarity and efficiency. They exist to “test the limits of programming language design”.
+
+The code for Rat Chaos probably looks similar to the text adventure game. The outcomes are probably determined using nested conditional statements. 
