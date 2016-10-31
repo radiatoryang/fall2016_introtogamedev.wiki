@@ -20,6 +20,9 @@ An "esoteric programming language" is a programming language that focuses less o
 
 I imagine that the code for Rat Chaos looks chaotic. Since there are quite a lot of different endings and choices a player can make during their gameplay I imagine that there is either a single large function that manages the entire game with a great number of conditionals, or a large number of functions that branch and connect each other.
 
+Tiffany Lieu
+The "10" in the 10PRINT code is the most conventional starting line number in BASIC. It is easy to add/multiply the line number if you want to add more lines to the code. We don't use this anymore because we have line numbers beside each code of line so it's easier for us to just go straight to the number of line code and edit the code. The "1" in "RND(1)" of the 10PRINT code means that the user will get a random value between 0 and 1. The esoteric programming language is a weird language that test or comment on programming languages. It exists because they want to test the proof of their own concept. Rat chaos's code is going to be very similar to the one that we are coding now (a bunch of conditional statements and a lot of nesting conditional statements). 
+
 Harvey Choi
 
 The 10 in the 10PRINT code is the most conventional starting line number in BASIC. Instead of numbering the lines in increments of 1, it is easier and much more useful to number lines in increments of 10 because the programmer can always add lines if he chooses to and more easily if a problem occurs in the program development. Now, we do not use line numbers, but we use them to simply look for the line number and edit the code if there is a problem with the code. Line numbers is used as a label in the modern days for program development.
