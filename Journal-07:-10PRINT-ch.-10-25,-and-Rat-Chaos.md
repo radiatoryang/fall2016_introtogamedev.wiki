@@ -94,3 +94,7 @@ Esoteric programming languages are “entirely new languages” with their own �
 
 I see the code for Rat Chaos looking a lot like the code for my text adventure game (although obviously a fair deal more complicated). The general layout and concepts remain the same between the games. The state that you’re in always changes based on option presented to you. So, the programmer just has to write code that represents each of these states, and compensates for movement between the states. 
 
+Adrienne:
+
+Lines of code were numbered in increments of 10 so that programmers could easily write more code without renumbering them. The "10" in 10PRINT code is there because 10 is "the most conventional starting line number in BASIC". We don't use it anymore because programming languages these days do not require them to be typed out. RND randomly returns a number between 0 and the number that is passed in the parameter. The "1" in RND(1) allows a random number between 0 and 1 (excluding 1) to be returned. Esoteric languages (or "weird" languages) focus on aesthetics and exist to "test
+the limits of programming language design and comment on programming languages themselves". The code for Rat Chaos has many conditional statements since there are so many rooms and choices for the player to make.
