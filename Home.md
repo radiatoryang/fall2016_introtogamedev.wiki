@@ -1,3 +1,14 @@
+# WEEK 9 HOMEWORK, due Monday Nov 7
+### read "What do Prototypes Prototypes"
+### play game Crayon Physics (demo)
+### build a Rube Goldberg machine
+- create 7+ phases (20 dominoes = 1 stage)
+- no default Unity colors
+- add school appropriate music (Ok GO music is banned)
+- 2 options for camera: 1 static camera that's zoomed out all the way, OR a physics camera, parent the camera to an object
+- to turn it in, build out a Windows standalone executable and (a) ZIP up your game, (b) put it on the class Slack
+
+
 # WEEK 8 HOMEWORK, due Monday 10/31
 - complete both sides of the code worksheet ("Classes", "if statements"), it's OK if you get wrong answers, you will get full credit as long as you completed it
 - complete the Text Adventure lab (including the last step: PERSONALIZE IT AND MAKE IT YOUR OWN! rewrite all the text, change the default colors, add a custom font from dafont.com, add 2 more rooms and 1 more gate... keep the game small and simple, it should take like 2-4 minutes to complete)... BE READY FOR TO SHOW / PLAYTEST IT IN-CLASS NEXT WEEK
