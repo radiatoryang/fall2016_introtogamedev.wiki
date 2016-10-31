@@ -1,13 +1,19 @@
 # WEEK 9 HOMEWORK, due Monday Nov 7
-### read "What do Prototypes Prototypes"
-### play game Crayon Physics (demo)
-### build a Rube Goldberg machine
-- create 7+ phases (20 dominoes = 1 stage)
+## journal 08: Crayon Physics and ch. 8 GDW https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-08:-Crayon-Physics---ch.-8-GDW
+## build a Rube Goldberg machine in Unity with 2D physics
+- create 7+ phases (20 dominoes = 1 stage), like 2-4 minutes long
 - no default Unity colors
 - add school appropriate music (Ok GO music is banned)
-- 2 options for camera: 1 static camera that's zoomed out all the way, OR a physics camera, parent the camera to an object
-- to turn it in, build out a Windows standalone executable and (a) ZIP up your game, (b) put it on the class Slack
+- 2 options for camera: a static camera that's zoomed out all the way, OR a physics-based camera (parent the camera to a physics object)
+- if you need inspiration, youtube "rube goldberg machine"... but avoid ropes / cloths / deforming things, that's hard to do
+### to turn it in, let's practice exporting
+- build out a Windows standalone executable and (a) ZIP up your game, (b) put it on the class Slack https://fall2016intro.slack.com/ 
+- include BOTH THE EXE AND THE _DATA FOLDER!!!
+- to ZIP in Windows, select EXE and _DATA folder > Send To > Compressed Folder
+- to ZIP in Mac OSX, select EXE and _DATA folder > Compress Items
 
+***
+***
 
 # WEEK 8 HOMEWORK, due Monday 10/31
 - complete both sides of the code worksheet ("Classes", "if statements"), it's OK if you get wrong answers, you will get full credit as long as you completed it
