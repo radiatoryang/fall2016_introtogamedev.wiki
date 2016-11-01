@@ -1,4 +1,7 @@
 # WEEK 9 HOMEWORK, due Monday Nov 7
+
+## reminder: no class on Wednesday Nov 2 (Robert is away in Vancouver delivering a talk)
+
 ## journal 08: Crayon Physics and ch. 8 GDW https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-08:-Crayon-Physics---ch.-8-GDW
 
 ## build a Rube Goldberg machine in Unity with 2D physics
