@@ -21,3 +21,14 @@ Kevin Zeng:
 
 Crayon Physics was probably a Technologic Prototype. The game was aimed as a rapid-prototype, as an exploration of game ideas. In Crayon Physics, players have the ability to interact with a ball using gravity, draw-able hooks, solid-object pins. There's also multiple versions of solutions. The physics system is complex, and it’s a gameplay concept to draw everywhere on everything.  
 I would prefer Technology prototyping for game development, because it’s a good way to “get the bad game ideas out of your system” (Purho). Ideas are often bad and rarely good for gameplay, this is why I want to list all the ideas onto something.
+
+
+Fannie Pan
+1)Game Mechanics are the formal aspects of the game. 
+2)Aesthetics are the visual and aural dramatic elements of the game. 
+3)Kinesthetics are the feel of the game, how the controls feel, how responsive the interface is etc. 
+4)Technology are the models of all of the software that it will take to make the game work technically. 
+
+Crayon Physics was the aesthetics prototype. There is an ongoing theme and aural dramatic elements of the game. If you were to look at crayon physics overall without playing, you will recognize the style and features it provides right away. There is a uniqueness and feel to the game (which can tie in with kinesthetics). Even the name of the game involves some sort of visual cue - "Crayon" which tells the user that crayons are involved. 
+
+Aesthetics prototype is the most important to me then kinesthetics. I love great user experience design because it tells the users they the designer took the time to research about their users and how they react to each function of the game, be it, visuals, buttons, animations etc. Also for me, I remember growing up and playing games that only looked appealing to my eyes. When something is designed well, I want to interact with it. For example, when I was younger, when Runescape was popular. I tried to play the game but never got pass through the tutorial. I thought the design and and the whole experience was tacky and visual unappealing. Because of that, I never really tried playing that game again.  
