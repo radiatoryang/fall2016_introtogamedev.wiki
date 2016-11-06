@@ -58,3 +58,6 @@ David:
  I think Crayon Physics achieve both Aesthetics and Technology prototype.  Through aesthetics (your drawings), technological (how you control the game) aspects are determined.  
 
  As a developer, I believe Aesthetics prototype is the most important part of game developing.  As a player, I play games mostly for their stories and the story-telling.  And I think through the Aesthetics, stories and story-telling are achieved.  
+
+Calvin:
+The four different types of prototyping include game mechanics, kinesthetics, technology, and aesthetics. Game mechanics focus on the formal aspects of the game, kinesthetics on the feel of the game, technology on the graphics, AI, coding aspects of the game, and aesthetics on the visual design of the game. I think Crayon Physics is a game mechanics prototype because it had to do with the way the player interacted with the environment to allow the ball to reach the checkpoint. I believe that the most important prototype is the aesthetic prototype. Games are meant to attract players’ attention with stunning visuals at first. It’s the best way to hook in an audience. 
