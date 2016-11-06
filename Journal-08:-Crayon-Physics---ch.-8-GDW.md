@@ -47,3 +47,14 @@ According to Fullerton, the four different types of prototypes are game mechanic
 I think Crayon Physics was a game mechanics prototype. I feel as if this app was designed for game developers to test different physics controls so that they would have better ideas for mechanics in their own games. For example, when I had to get a ball from one end of a lever to a hole, I had to add weight to the other side of the lever so that the ball would fly into the hole. I also had to drop the weight from the proper height so that the weight had enough force to cause the ball to fly over into the hole. Practically, this could be used to move a player’s avatar from one place to another through the use of levers and weights in a puzzle game.
 
 As a game designer, I prefer to focus on prototyping game mechanics. I like to imagine a lot of game mechanics but I know that for a lot of the time those mechanics would not work out because they don’t fit the game. A player’s game experience is directly linked to how the game is played and if the game’s mechanics are terrible, then the player experience will also be terrible.
+
+David:
+
+> - Mechanics: Formal aspect.
+  - Aesthetics: Art aspect
+  - Kinesthetics: Fell aspect.
+  - Technology: Technical aspect.
+
+> I think Crayon Physics achieve both Aesthetics and Technology prototype.  Through aesthetics (your drawings), technological (how you control the game) aspects are determined.  
+
+> As a developer, I believe Aesthetics prototype is the most important part of game developing.  As a player, I play games mostly for their stories and the story-telling.  And I think through the Aesthetics, stories and story-telling are achieved.  
