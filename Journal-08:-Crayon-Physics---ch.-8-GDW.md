@@ -50,7 +50,7 @@ As a game designer, I prefer to focus on prototyping game mechanics. I like to i
 
 David:
 
- - Mechanics: Formal aspect.
+  - Mechanics: Formal aspect.
   - Aesthetics: Art aspect
   - Kinesthetics: Fell aspect.
   - Technology: Technical aspect.
