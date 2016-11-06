@@ -55,6 +55,6 @@ David:
   - Kinesthetics: Fell aspect.
   - Technology: Technical aspect.
 
-> I think Crayon Physics achieve both Aesthetics and Technology prototype.  Through aesthetics (your drawings), technological (how you control the game) aspects are determined.  
+ I think Crayon Physics achieve both Aesthetics and Technology prototype.  Through aesthetics (your drawings), technological (how you control the game) aspects are determined.  
 
-> As a developer, I believe Aesthetics prototype is the most important part of game developing.  As a player, I play games mostly for their stories and the story-telling.  And I think through the Aesthetics, stories and story-telling are achieved.  
+ As a developer, I believe Aesthetics prototype is the most important part of game developing.  As a player, I play games mostly for their stories and the story-telling.  And I think through the Aesthetics, stories and story-telling are achieved.  
