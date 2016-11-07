@@ -5,7 +5,7 @@
 ## journal 08: Crayon Physics and ch. 8 GDW https://github.com/radiatoryang/fall2016_introtogamedev/wiki/Journal-08:-Crayon-Physics---ch.-8-GDW
 
 ## build a Rube Goldberg machine in Unity with 2D physics
-- create 7+ phases (20 dominoes = 1 stage), like 2-4 minutes long
+- create 7+ phases (20 dominoes = 1 stage), like 1-3 minutes long
 - no default Unity colors
 - add school appropriate music (Ok GO music is banned)
 - 2 options for camera: a static camera that's zoomed out all the way, OR a physics-based camera (parent the camera to a physics object)
