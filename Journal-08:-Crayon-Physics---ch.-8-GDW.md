@@ -109,3 +109,12 @@ The 4 different types of prototypes are game mechanics, aesthetics, kinesthetics
 Crayon Physics probably focused on kinesthetics and technology. The mechanics are fairly simple and focus more on the physics. The drawing of the shapes was smooth and instantaneous. I found myself trying to see how the ball would react to various shapes rather than trying to find the best way to solve a level. 
 
 Kinesthetics is the most important to me. This is probably because I grew up playing quite a bit of Nintendo. The graphics aren’t the best and the mechanics aren’t too complicated. But since the games are fluid and the controls are intuitive, I find myself still enjoying the game.
+
+Dinesh:
+
+The four different types of prototypes are Game Mechanics, Aesthetics, Kinesthetics, and Technology. Game Mechanics are the core mechanics and gameplay of the game. Aesthetics are characteristics such as the story, art, and sounds of the game. Kinesthetics are the “feel” of the game, and include characteristics such as the user interface and interaction. Technology refers to the actual technical characteristics of the game, such as programming language, graphics, algorithms, physics engines, etc.
+	
+I think that Crayon Physics was an aesthetic prototype. The art style and the use of crayons was something that stood out to me. It seemed very calm and relaxed, and evoked a certain aesthetic in a way that seemed very well thought out. Various aspects of the game, from the user-interactive crayon art and the tranquil music, made it seem like an aesthetic prototype.
+	
+For me, personally, game mechanics are the most important characteristic to prototype for. Ultimately, the mechanics of your game are what make it enjoyable to play and keep people coming back for more. Obviously, aesthetics, kinesthetic, and technology are all very important to a successful game. However, I still think that game mechanics are the base that the rest should be built upon.
+
