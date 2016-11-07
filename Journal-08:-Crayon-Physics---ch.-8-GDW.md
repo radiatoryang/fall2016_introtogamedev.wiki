@@ -95,3 +95,9 @@ Technology - This prototype consists of all the technical details of the game, t
 I think Crayon Physics is a very Technological and Kinesthetic heavy game, the interaction between the game and the player is simple yet intuitive. However because we have a free range of things to draw, the physics of each shape or polygon that we input affects the game itself.
 
 I would say Kinesthetics is very important towards a game, because there are games that do not have very pleasing aesthetics but the interaction between the play and the game shows how effective kinesthetics are. Example such as Dragons and Dungeons, Card Games, and ever Undertale ( Subjective ).
+
+Adrienne:
+
+The four different types of prototypes are: Game mechanics which are the formal aspects of the game, Kinesthetics which is how the game feels and how the controls feel, Technology which is models of all the software that the game needs to function technically, Aesthetics which is the visual and aural elements of the game. 
+I think Crayon Physics was an aesthetic prototype. It had very strong crayon visuals such as the way the lines and shapes were drawn and how it was colorful against a white background (which probably represents paper). The way the levels were drawn also looked like a little kid drew the clouds and houses with a crayon because the art was very simple.
+Game mechanics is the most important prototype to me. The user's experience is important and they should be able to enjoy the way the game is played. The game could have amazing visuals, but if the player doesn't enjoy playing the game then it's worthless. 
