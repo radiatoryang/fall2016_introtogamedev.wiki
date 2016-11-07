@@ -14,8 +14,8 @@
 ### to turn it in, let's practice exporting
 - build out a Windows standalone executable and (a) ZIP up your game, (b) put it on the class Slack https://fall2016intro.slack.com/ 
 - include BOTH THE EXE AND THE _DATA FOLDER!!!
-- to ZIP in Windows, select EXE and _DATA folder > Send To > Compressed Folder
-- to ZIP in Mac OSX, select EXE and _DATA folder > Compress Items
+- to ZIP in Windows, select EXE and _DATA folder > right-click Send To > Compressed Folder
+- to ZIP in Mac OSX, select EXE and _DATA folder > right-click Compress Items
 
 ***
 ***
