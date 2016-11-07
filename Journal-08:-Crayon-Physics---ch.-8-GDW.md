@@ -85,3 +85,13 @@ The four types of prototypes are Game Mechanics, Kinesthetic, Technology, and Ae
 I think Crayon Physics was a kinesthetic prototype. What stands out the most about this game was the method in which the players play it. They draw objects onto the screen and have them interact with the environment. I think the designers needed to make sure that this method of control felt right in order to proceed.
 The most important prototype type to me would have to be the kinesthetic. A game could have an awesome story line and it can look amazing, but if the controls feel awkward or non-intuitive then it would be difficult to continue playing. 
 
+Jonatan:
+4 Types: Game Mechanics, Kinesthetics, Technology, and Aesthetics.
+Game Mechanics - Include the formal elements which dedicates how the game is suppose to play. Prototyping Game Mechanics aim to narrow down the perspective game play mechanics, and determine if these formal elements work.
+Aesthetics - The visuals and the sounds of game, these prototypes may range from storyboards to simple artistic renderings of character, game play, scenery, etc. Using these simple mock ups, this can help narrow the proper aesthetic feel of the game.
+Kinesthetics - The feel of the Game, similar to UX Kinesthetic prototyping aims to determine how the player is interacting with the game, how they feel about these menus, buttons, layouts, etc. This helps the game designer determine what kind of game play is necessary, is it touch, buttons, voice, etc.
+Technology - This prototype consists of all the technical details of the game, the engines, the AI, the physics, the rendering engine, etc. All which determines how the game is going to be programmed, this type prototype helps game designers choose between certain engines, and software which their game is going to be based on.
+
+I think Crayon Physics is a very Technological and Kinesthetic heavy game, the interaction between the game and the player is simple yet intuitive. However because we have a free range of things to draw, the physics of each shape or polygon that we input affects the game itself.
+
+I would say Kinesthetics is very important towards a game, because there are games that do not have very pleasing aesthetics but the interaction between the play and the game shows how effective kinesthetics are. Example such as Dragons and Dungeons, Card Games, and ever Undertale ( Subjective ).
