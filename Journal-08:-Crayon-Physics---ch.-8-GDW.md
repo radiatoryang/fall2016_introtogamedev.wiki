@@ -8,6 +8,15 @@
 add responses below here
 ***
 
+
+Orlando Diaz
+
+The 4 different kinds of prototypes are: Game Mechanics, which focus on the gameplay itself and formal aspects of a game. Kinestetics, which focuses on how the game feels and how the players themselves feel and interact with the game. Aesthetics which focus purely on the visuals, story, music, menus, and how pleasing the game is to the senses. And Technology which focuses on the backbone of the game such as the code, graphics, AI, algorithms, physics, and math.
+
+The prototype Crayon Physics was was mostly aesthetic and game mechanics. Aesthetic due to the obviously childlike and relaxing appeal the art and soundtrack had to "draw" the player in. The game mechanics came mostly from the game directing the player to trying certain tricks with the drawings. This then shows off the main mechanics of the game and lets the player know what to expect.
+
+The prototype most important to me was always the aesthetics because without it, the game would have zero charm. I've always been fascinated with unique art styles and especially pixel-art, which I'm currently improving at. It is mind-boggling how much variety and excellence there is in the look and sounds from the game for me since I started playing.
+
 Tiffany Lieu
 The four different prototypes are:
 1. Game Mechanics:The core and formal aspects of the game
