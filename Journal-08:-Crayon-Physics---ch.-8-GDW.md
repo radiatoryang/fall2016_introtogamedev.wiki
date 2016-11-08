@@ -9,6 +9,13 @@ add responses below here
 ***
 
 
+Kimberly Chen
+
+The four different types of prototypes Fullerton mentions are “aesthetic,” “technology,” “game mechanics,” and “kinesthetics.”  An aesthetic prototype refers to a game’s visual representation, while a technology prototype focuses on the logistics of hardware capability. A game mechanics prototype hones in on the formal elements of the gameplay, and kinesthetics refer to how players feel when they play the game. 
+Crayon Physics, while having elements of all of the four aforementioned descriptions, best fits an aesthetic prototype. As the name suggests, it’s a game about drawing with a crayon. To achieve this appeal fully, the aesthetic properties of the game must be on point: from the skipping of the crayon to the playful, non-threatening design of the interface. These are just a few features of the game that contribute to the seemingly childish nature of the game, and falling under aesthetic design. 
+As a developer, I find that aesthetics and kinesthetics are the most important to me. (I say both, because I believe they go hand-in-hand when considering how a game will be perceived by players, and what the game will make them think and feel.) I love games that push boundaries in terms of evoking a feeling. One of my favorite examples is The Stanley Parable, in which the game is almost like an anti-game. The game itself toys with the player’s expectations of how games should be played, turning player agency and free will on its head. To achieve this, both aesthetics and kinesthetics must be a priority to truly focus on player experience.
+
+
 Orlando Diaz
 
 The 4 different kinds of prototypes are: Game Mechanics, which focus on the gameplay itself and formal aspects of a game. Kinestetics, which focuses on how the game feels and how the players themselves feel and interact with the game. Aesthetics which focus purely on the visuals, story, music, menus, and how pleasing the game is to the senses. And Technology which focuses on the backbone of the game such as the code, graphics, AI, algorithms, physics, and math.
