@@ -1,7 +1,5 @@
 # WEEK 10 HOMEWORK, due Nov 14
 
-### JOURNAL 10: read ch. 7 of Game Design Workshop about PROTOTYPING, write a short response
-
 ### FINAL PROJECT: INITIAL PROTOTYPES
 - examples of paper prototypes: https://www.youtube.com/watch?v=8lUYlo08qtI or https://www.youtube.com/watch?v=k-nfWQLmlMk (those examples use gamepad / tablet touch... yours should use keyboard / mouse!)
 - come up with 2-3 different ideas, and paper prototype each idea
