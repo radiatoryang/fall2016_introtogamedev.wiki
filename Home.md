@@ -10,6 +10,21 @@
 - basic questions your paper prototype should answer: cooperative or competitive? player controls? camera perspective? goal of game? intended experience goal? 
 
 ***
+
+# FINAL PROJECT
+- make a 2 local multiplayer game for ages 10+ ("local multiplayer" = both players on same machine)
+- go for "simple, but interesting"
+- must use mouse / keyboard
+- competitive or cooperative?
+- banned: no comics, anime, fantasy, sci-fi, military, no zombies, no licensed IP or fan games
+
+## FINAL PROJECT GROUPS
+- Orlando, Tiffany, Laila, Adrienne
+- Quan, Matthew, Harvey, Saif
+- Calvin, David, Fannie, Kimberly
+- John, Kevin, Dinesh
+
+***
 ***
 
 # WEEK 9 HOMEWORK, due Monday Nov 7
