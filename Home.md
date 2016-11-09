@@ -6,7 +6,7 @@
 - examples of paper prototypes: https://www.youtube.com/watch?v=8lUYlo08qtI or https://www.youtube.com/watch?v=k-nfWQLmlMk (those examples use gamepad / tablet touch... yours should use keyboard / mouse!)
 - come up with 2-3 different ideas, and paper prototype each idea
 - next week, you will "test" your "video games" with classmates... and then as a group, you'll commit to one idea and start developing it in Unity
-- DO NOT OPEN UNITY YET!!!
+- DO NOT OPEN UNITY YET!!! KEEP IT SIMPLE!!! YOUR PAPER PLAYTEST SHOULD LAST 2-5 MINUTES
 - basic questions your paper prototype should answer: cooperative or competitive? player controls? camera perspective? goal of game? intended experience goal? 
 
 ***
