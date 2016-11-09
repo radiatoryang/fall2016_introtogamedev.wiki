@@ -9,7 +9,7 @@
 
 ***
 
-# FINAL PROJECT
+# FINAL PROJECT (deliverable due Dec 19)
 - make a 2 local multiplayer game for ages 10+ ("local multiplayer" = both players on same machine)
 - go for "simple, but interesting"
 - must use mouse / keyboard
