@@ -7,7 +7,7 @@
 - come up with 2-3 different ideas, and paper prototype each idea
 - next week, you will "test" your "video games" with classmates... and then as a group, you'll commit to one idea and start developing it in Unity
 - DO NOT OPEN UNITY YET!!!
-- highly recommended: meet outside of class for 1-2 hours to do this
+- basic questions your paper prototype should answer: cooperative or competitive? player controls? camera perspective? goal of game? intended experience goal? 
 
 ***
 ***
