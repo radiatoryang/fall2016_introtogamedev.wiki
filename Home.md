@@ -1,7 +1,9 @@
 # WEEK 11 HOMEWORK, due Nov 21
-- have a Unity prototype ready to playtest
+## have a Unity prototype ready to playtest
 - don't do any final graphics or sounds, just have an "unskinned" basic game that's like "orange sphere vs. blue sphere"
 - how to share and merge work? use Assets > Import / Export Package
+
+## journal 11, read GDW ch. 15... journal link coming soon
 
 ***
 
