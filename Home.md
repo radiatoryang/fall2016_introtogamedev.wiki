@@ -3,7 +3,7 @@
 - don't do any final graphics or sounds, just have an "unskinned" basic game that's like "orange sphere vs. blue sphere"
 - how to share and merge work? use Assets > Import / Export Package
 
-## journal 11, read GDW ch. 15... journal link coming soon
+## journal 11, read Game Feel ch. 1, write a short response:
 
 ***
 
