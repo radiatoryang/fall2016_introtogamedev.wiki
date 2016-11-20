@@ -19,3 +19,11 @@ In my opinion, game feel refers to the degree of immersion, responsiveness, and 
 The purpose of Figure 1.4 is to emphasize the importance of polish to game feel. Polish adds “appeal and emphasizes the physical natures of interactions,” and that can be seen from the Street Fighter II animation in Figure 1.4. Without the animations, Street Fighter turns into just some blocks.
 	
 The purpose of Figure 1.15 is to show how the balance between “challenge” and “ability” affects the flow of the game. The reading tells us that if a game is too challenging, it makes players anxious. If a game is too skill-based, they feel bored. However, a proper balance between these two characteristics promotes the “flow state” for “maximum player engagement.”
+
+Kevin:
+
+Game feel is the experience of playing a game. Playing a character in the game, you should have the feelings that you are this character and have control of him, as an extension of identity and of the senses that create the game-world interaction. Game feel needs to be toned so you don't feel like a stone monument moving, jumping, and punching. It requires aesthetics: the animation of the character and everything he interacts with.
+
+Figure 1.4 represents the game feel of Street Fighter. Minimizing the aesthetics of this game removes its game feel. The player cannot comprend control with these fighting boxes, while he feels the action with sprites.
+
+Figure 1.5 demonstrates effects of object flexibility (squash and stretch). The aesthetics of the blob makes it obvious that it seems like it feels gooey.
