@@ -12,6 +12,14 @@ add a 100-ish word response below
 Quan-
 To me, game feel is about the amount of engagement that player has with the game that enables them to be fully immersed in the gameplay. This can be achieved through a number of different ways - from physical to virtual control, realistic graphics, voice control, etc. The purpose of figure 1.4 is to show the purpose of polish as a component of Game Feel. While polish is not needed for the functionality of the game, as expressed in figure 1.4, it makes the game more interesting and appealing, thus enhancing the feel of the game. The purpose of figure 1.15 is to demonstrate the careful planning required when creating the skill level required for each aspect of the game. Some players may learn the game very quickly and may find the game to be boring very soon, others may not understand the game as fast and may find the same levels quite difficult. To balance out these feelings of frustration, the intensity of each level must correlate with the skill level of each play in such a way that it the player can enter the “zone” or the “flow;” being fully engaged in the game.
 
+Orlando:
+
+Game feel, for me, is how much the controls of a game interact with the aesthetics put to correspond with the actions the player makes. Things like sound design, animation, art, physics, and how the player interacts with all these all come together to form the game feel. Immersion also plays a large part in game feel as it also results from controls and aesthetics.
+
+Figure 1.4 is there to show how unappealing and boring Street Fighter would look to the average player. If the characters themselves were absent and only had the blocky representations of their hitboxes in their place, a lot of the appeal of Street Fighter would be gone. Street Fighter is famous for their character designs and many consider Ryu to be a gaming icon. If the game feel (aka their designs) weren't there, then a lot of the charm of the game would be lost.
+
+Figure 1.15 shows a flow chart that demonstrates how properly engaged a player is. The skills required by the player should be properly balanced with the overall difficulty of the game. If a player feels like there is no skill involved, then they will gradually grow bored with the game unless the luck, difficulty, and what's expected of a player are properly managed. If a game is too easy, then it's easy for the player to also get bored, and if the game is too hard or the control over the game feels too loose, then the player can get easily frustrated. Examples: Easy game done right = Kirby's Epic Yarn, Hard game done right = Super Meat Boy, Luck and Skill balance well handled = Mario Kart and Super Smash Bros.
+
 Dinesh:
 
 In my opinion, game feel refers to the degree of immersion, responsiveness, and control that the player feels as they play the game. According to the reading, the three building blocks of game feel are Real-Time Control, Simulated Space, and Polish.
