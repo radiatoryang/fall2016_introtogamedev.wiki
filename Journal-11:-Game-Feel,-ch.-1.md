@@ -52,7 +52,7 @@ Game feel, in my opinion, is a way a player is feeling when he or she is playing
 Calvin:
 Game feel is the amount of interaction between the game and the player in order to allow the player to enjoy the game to the maximum. Aesthetics, story, controls, etc all affect the game feel. Figure 1.4 shows Street Fighter before the sprites are added, it looks like a bunch of boxes moving on a screen. It doesn’t really look appealing to the player. Figure 1.15 shows the proportionality between the player’s ability and the game’s difficulty. The ideal to follow would be the arrow directly down the middle to create a good balance. If it leans too much towards ability that means the game is too easy and the player would get bored. If it leans too much towards challenge that means the game is just insanely hard or annoying and it creates anxiety for the player. 
 
-Matthew Chan:
+Matthew:
 
 Game feel is a game’s ability to sell the player on the idea of this virtual world. The text talks about “true” game feel and how some games are not able to achieve this. They say that the three parts to game feel are real-time control, simulated space, and polish. However, I think game feel can be reached with only the first two. A player can still be immersed in a game without polish. Just because a game doesn’t animate a deformed ball when bouncing or a character bleeding when being hit does not mean a player cannot still be engaged in the gameplay. Polish is only a means for enhancing game feel for certain types of players.
 
