@@ -35,3 +35,8 @@ Game feel is the experience of playing a game. Playing a character in the game, 
 Figure 1.4 represents the game feel of Street Fighter. Minimizing the aesthetics of this game removes its game feel. The player cannot comprend control with these fighting boxes, while he feels the action with sprites.
 
 Figure 1.5 demonstrates effects of object flexibility (squash and stretch). The aesthetics of the blob makes it obvious that it seems like it feels gooey.
+
+Laila:
+
+To me, game feel is how well a game is able to simulate something in a realistic way. A game with good game feel should make me feel immersed in the game. Figure 1.4 demonstrates the importance of polish in game feel. The figure illustrates Street Fighter with and without animation. Although both technically work, the game without the animation will not attract gamers to play the game. The animation breathes life into the game. Figure 1.15 shows that in order for a game to allow a player to be in the “zone”, it must create a balance between ability and challenge. If a player is given challenges that he has not acquired the skills to handle, then he might feel anxiety. If the player is skilled, but is not challenged enough then he may become bored with the game. A game designer needs to find the perfect balance between the two to keep the players engaged in the game.
+
