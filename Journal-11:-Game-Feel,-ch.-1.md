@@ -59,3 +59,9 @@ Game feel is a game’s ability to sell the player on the idea of this virtual w
 Figure 1.4 is showing that without polish, games would be less perceptually convincing and less appealing.
 
 Figure 1.15 shows that in order for a game to have a good flow, it has to have a good balance between skill and challenge.
+
+Adrienne:
+
+Game feel is how well the player can interact with the game. They should be able to immerse themselves in the game by having full control over the character they're playing as and the game should respond smoothly when the player controls their character. Figure 1.4 shows how valuable polish is in games. The player would not find Street Fighter as appealing if their character was just an oddly shaped box. The player would control their character to kick or punch, but all they would see is the box moving back and forth. The player would not be able to immerse themselves in the game as much and would have a negative game feel as a result. Figure 1.15 shows that the game should be challenging enough for the player's skill level to keep them engaged. The player would be bored of the game quickly if the game is not challenging enough and the player would probably get frustrated and not enjoy playing the game if the game is too challenging.
+
+
