@@ -9,6 +9,13 @@
 add a 100-ish word response below
 ***
 
+Kimberly:
+"Game feel" is how a player experiences a game via how they perceive the aesthetics and controls. It is a rather elusive idea that encapsulates player-to-game interaction. 
+
+Figure 1.4 is a display of just how different players may perceive a game based on visuals. Street Fighter II, as implied through the title, is a fighting game. However, without the players looking like fighters, the game almost seems to lose its core concept. This is an example of how much art direction may contribute to game feel.
+
+Figure 1.15 is a very general graph displaying the relation between the challenge of the game and the ability of the player and what contributes to an ideal "flow." For example, without the right proportion of either, the game may start to feel boring or too anxiety-inducing: both of which aren't ideal for the intended game feel.
+
 Quan-
 To me, game feel is about the amount of engagement that player has with the game that enables them to be fully immersed in the gameplay. This can be achieved through a number of different ways - from physical to virtual control, realistic graphics, voice control, etc. The purpose of figure 1.4 is to show the purpose of polish as a component of Game Feel. While polish is not needed for the functionality of the game, as expressed in figure 1.4, it makes the game more interesting and appealing, thus enhancing the feel of the game. The purpose of figure 1.15 is to demonstrate the careful planning required when creating the skill level required for each aspect of the game. Some players may learn the game very quickly and may find the game to be boring very soon, others may not understand the game as fast and may find the same levels quite difficult. To balance out these feelings of frustration, the intensity of each level must correlate with the skill level of each play in such a way that it the player can enter the “zone” or the “flow;” being fully engaged in the game.
 
