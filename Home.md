@@ -1,3 +1,13 @@
+# WEEK 12, due Nov 28
+- have another iteration ready to test on Monday
+- have a first pass on graphics (skin the player objects at least)
+- make sure you have win/loss states implemented and coded
+- respond to the feedback you got
+- meet at some point in real-life for 1-2+ hours
+
+***
+***
+
 # WEEK 11 HOMEWORK, due Nov 21
 ## have a Unity prototype ready to playtest
 - don't do any final graphics or sounds, just have an "unskinned" basic game that's like "orange sphere vs. blue sphere"
