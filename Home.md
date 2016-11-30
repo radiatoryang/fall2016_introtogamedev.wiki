@@ -1,3 +1,29 @@
+# WEEK 13 HOMEWORK
+
+## PLAYTEST ANOTHER ITERATION ON MONDAY 12/5
+- what was the feedback from last playtest session?
+- what needs to be done next?
+- who should do what?
+- do you need any help to do ____?
+
+### SUGGESTED FEATURES TO ADD:
+- music? (remember how much of a difference it made in the Juice It Or Lose It video talk???)
+- player sounds, sounds for impacts, sounds when you pick up a powerup, etc. basically every important in-game event should have its own sound
+- screen shake upon certain impacts/events (when a player gets hurt, etc.)
+- change player graphic (flash red? flash white? grow larger?) briefly when a player gets hit
+- add a start screen that says (a) the title of your game, (b) the controls, (c) the goal of the game... **HINT: make the start title screen in a separate scene, and then load your "game scene" afterwards!**
+- add end screen(s) (can be a separate scene or not, up to you)
+- do level design? have more than 1 level if you want? you can load a random scene each time you progress from the title screen, or make your own level select scene ("press 1 to go to the Dungeon level, press 2 to go to Mom's Basement level")
+
+### SOUND RESOURCES
+- sound synthesis: in class we used BFXR http://www.bfxr.net/
+- sound recording: most popular free lightweight audio tool is Audacity http://www.audacityteam.org/
+- sound downloads: http://www.freesound.org/ is the biggest free sound database, pretty high quality, you'll probably want to trim/mix the sounds in Audacity
+- free music: games usually use https://incompetech.com/ for free music
+
+***
+***
+
 # WEEK 12, due Nov 28
 - have another iteration ready to test on Monday
 - have a first pass on graphics (skin the player objects at least)
