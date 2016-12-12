@@ -1,3 +1,7 @@
+# FINAL PROJECT
+- deliverable due on 12/21 (one week after last day of class)
+
+
 # WEEK 13 HOMEWORK
 
 ## PLAYTEST ANOTHER ITERATION ON MONDAY 12/5
