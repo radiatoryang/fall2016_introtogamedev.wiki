@@ -1,6 +1,6 @@
 # FINAL PROJECT, deliverable due on 12/21 (one week after last day of class)
 - **DEPARTMENT REQUIREMENT, 5% OF YOUR GRADE:** files must be publicly hosted on an BMXC NYU Poly IDM server (talk to Elton Kwok, MAGNET 883, eltonkwok(at)nyu.edu, for space on sites.bxmc.poly.edu) 
-- 1 publicly accessible webpage with 1+ screenshots and 1 paragraph description, and playable build of your game (either an embedded WebGL build, or download links to both the Windows AND OSX Standalone builds in .ZIP files)
+- 1 publicly accessible webpage with 1+ screenshots and 1 paragraph description, and playable build of your game (either an embedded WebGL build, or download links to both the Windows AND OSX Standalone builds in .ZIP files)... the webpage does not have to look nice, it just has to document everything
 - 300 word "post-mortem" write-up that you write together as a group, submit it via Slack message (or @ me in Slack)... discuss: (1) the original plan and concept, division of responsibilities and the general work that each person did (2) what "went right", (3) what "went wrong", technical challenges and Unity problems, workflow issues, (4) what else you would do if you had more time, (5) anything else you think I should know
 
 ***
