@@ -1,3 +1,15 @@
+# FINAL PROJECTS FROM STUDENTS:
+
+- "Robert in Space" http://sites.bxmc.poly.edu/~hyuntaechoi/GameDev/Robert_In_Space/
+- "Chicken Fight" http://sites.bxmc.poly.edu/~kevinzeng/ChickenFight/
+- "Bumper Birds" http://sites.bxmc.poly.edu/~tiffanylieu/AFS/index.php/2016/12/21/bumper-birds/
+- "Bakery Bash" http://sites.bxmc.poly.edu/~calvincheang/BakeryBash/
+
+
+***
+archived info:
+***
+
 # FINAL PROJECT, deliverable due on 12/21 (one week after last day of class)
 - **DEPARTMENT REQUIREMENT, 5% OF YOUR GRADE:** files must be publicly hosted on an BMXC NYU Poly IDM server (talk to Elton Kwok, MAGNET 883, eltonkwok(at)nyu.edu, for space on sites.bxmc.poly.edu) 
 - 1 publicly accessible webpage with 1+ screenshots and 1 paragraph description, and playable build of your game (either an embedded WebGL build, or download links to both the Windows AND OSX Standalone builds in .ZIP files)... the webpage does not have to look nice, it just has to document everything
